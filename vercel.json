@@ -83,6 +83,56 @@
       "source": "/blog-hub-casablanca",
       "destination": "/insights",
       "permanent": false
+    },
+    {
+      "source": "/case-morocco-startup-awards",
+      "destination": "/portfolio",
+      "permanent": true
+    },
+    {
+      "source": "/fr/case-morocco-startup-awards",
+      "destination": "/fr/portfolio",
+      "permanent": true
+    },
+    {
+      "source": "/case-the-bridge",
+      "destination": "/portfolio",
+      "permanent": true
+    },
+    {
+      "source": "/fr/case-the-bridge",
+      "destination": "/fr/portfolio",
+      "permanent": true
+    },
+    {
+      "source": "/case-dacia-bigster",
+      "destination": "/portfolio",
+      "permanent": true
+    },
+    {
+      "source": "/fr/case-dacia-bigster",
+      "destination": "/fr/portfolio",
+      "permanent": true
+    },
+    {
+      "source": "/case-pavillon-maroc",
+      "destination": "/portfolio",
+      "permanent": true
+    },
+    {
+      "source": "/fr/case-pavillon-maroc",
+      "destination": "/fr/portfolio",
+      "permanent": true
+    },
+    {
+      "source": "/case-soiree-de-gala",
+      "destination": "/portfolio",
+      "permanent": true
+    },
+    {
+      "source": "/fr/case-soiree-de-gala",
+      "destination": "/fr/portfolio",
+      "permanent": true
     }
   ],
   "rewrites": [

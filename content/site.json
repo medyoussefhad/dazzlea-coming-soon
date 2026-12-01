@@ -42,7 +42,7 @@
       }
     },
     {
-      "value": 3,
+      "value": 4,
       "suffix": "",
       "label": {
         "fr": "Pôles d'expertise",
@@ -137,6 +137,134 @@
           "size": "lg"
         }
       ]
+    }
+  ],
+  "showcase": [
+    {
+      "image": "/assets/work/studio/studio-36.jpg",
+      "tag": {
+        "fr": "Spectacles de drones",
+        "en": "Drone shows"
+      }
+    },
+    {
+      "image": "/assets/work/studio/studio-29.jpg",
+      "tag": {
+        "fr": "Salons & stands",
+        "en": "Trade shows & booths"
+      }
+    },
+    {
+      "image": "/assets/work/studio/studio-27.jpg",
+      "tag": {
+        "fr": "Dîners de gala",
+        "en": "Gala dinners"
+      }
+    },
+    {
+      "image": "/assets/work/studio/studio-39.jpg",
+      "tag": {
+        "fr": "Production audiovisuelle",
+        "en": "Audiovisual production"
+      }
+    },
+    {
+      "image": "/assets/work/studio/studio-25.jpg",
+      "tag": {
+        "fr": "Catering & F&B",
+        "en": "Catering & F&B"
+      }
+    },
+    {
+      "image": "/assets/work/studio/studio-35.jpg",
+      "tag": {
+        "fr": "Concerts & shows",
+        "en": "Concerts & shows"
+      }
+    },
+    {
+      "image": "/assets/work/studio/studio-24.jpg",
+      "tag": {
+        "fr": "Décoration & scénographie",
+        "en": "Decor & scenography"
+      }
+    },
+    {
+      "image": "/assets/work/studio/studio-31.jpg",
+      "tag": {
+        "fr": "Conférences & forums",
+        "en": "Conferences & forums"
+      }
+    },
+    {
+      "image": "/assets/work/studio/studio-41.jpg",
+      "tag": {
+        "fr": "Réceptions",
+        "en": "Receptions"
+      }
+    },
+    {
+      "image": "/assets/work/studio/studio-11.jpg",
+      "tag": {
+        "fr": "Salons & stands",
+        "en": "Trade shows & booths"
+      }
+    },
+    {
+      "image": "/assets/work/studio/studio-33.jpg",
+      "tag": {
+        "fr": "Événements culturels",
+        "en": "Cultural events"
+      }
+    },
+    {
+      "image": "/assets/work/studio/studio-40.jpg",
+      "tag": {
+        "fr": "Production audiovisuelle",
+        "en": "Audiovisual production"
+      }
+    },
+    {
+      "image": "/assets/work/studio/studio-30.jpg",
+      "tag": {
+        "fr": "Spectacles & shows",
+        "en": "Shows & performances"
+      }
+    },
+    {
+      "image": "/assets/work/studio/studio-43.jpg",
+      "tag": {
+        "fr": "Catering & F&B",
+        "en": "Catering & F&B"
+      }
+    },
+    {
+      "image": "/assets/work/studio/studio-23.jpg",
+      "tag": {
+        "fr": "Retail & aménagement",
+        "en": "Retail & fit-out"
+      }
+    },
+    {
+      "image": "/assets/work/studio/studio-34.jpg",
+      "tag": {
+        "fr": "Événements culturels",
+        "en": "Cultural events"
+      }
+    },
+    {
+      "image": "/assets/work/studio/studio-28.jpg",
+      "tag": {
+        "fr": "Logistique & montage",
+        "en": "Logistics & set-up"
+      }
+    },
+    {
+      "image": "/assets/work/studio/studio-44.jpg",
+      "tag": {
+        "fr": "Catering & F&B",
+        "en": "Catering & F&B"
+      }
     }
   ]
 }

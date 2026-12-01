@@ -40,7 +40,7 @@
   }
 
   // ------------------------------------------------------------------ schemas
-  const CATS = [['marketing', 'Marketing, Communication & Digital'], ['events', 'Events, Scenography, Logistics & Catering'], ['innovation', 'Innovation, Business Development & Consulting']];
+  const CATS = [['marketing', '01 · Communication, Digital & Creative'], ['events', '02 · Events, Experiences, Scenography, Logistics & Catering'], ['innovation', '03 · Business Development, Innovation & Consulting'], ['retail', '04 · Marketing & Retail']];
   const ICATS = [['morocco', 'Morocco'], ['strategy', 'Strategy'], ['events', 'Events'], ['africa', 'Africa'], ['trends', 'Trends']];
   const HTML_HELP = 'You can use <strong>bold</strong>, <em>italic</em> and <br> for a line break.';
 
@@ -83,6 +83,34 @@
         { key: 'label', type: 'i18n', label: 'Small label' },
         { key: 'heading', type: 'i18n', label: 'Heading' },
         { key: 'text', type: 'i18n', multiline: true, label: 'Text', help: HTML_HELP },
+      ] } },
+    ] },
+    { group: 'Story chapters (scroll-driven)', fields: [
+      { key: 'chapters', type: 'list', label: 'Chapters — each one: a short title, 1–2 lines of text and 1–2 photos', itemLabel: 'Chapter', of: { type: 'object', fields: [
+        { key: 'label', type: 'i18n', label: 'Small label (e.g. 01 · Organisation)' },
+        { key: 'title', type: 'i18n', label: 'Title', help: 'Put the second half in <em>…</em> for the italic accent.' },
+        { key: 'text', type: 'i18n', multiline: true, label: 'Text' },
+        { key: 'images', type: 'list', label: 'Photos (1 or 2)', itemLabel: 'Photo', of: { type: 'object', fields: [{ key: 'src', type: 'image', label: 'Photo' }] } },
+      ] } },
+    ] },
+    { group: 'Reel (vertical video in a phone frame)', fields: [
+      { key: 'reel.video', type: 'text', label: 'Reel video link (.mp4)' },
+      { key: 'reel.poster', type: 'image', label: 'Reel cover image' },
+      { key: 'reel.title', type: 'i18n', label: 'Title next to the reel' },
+    ] },
+    { group: 'Films', fields: [
+      { key: 'films', type: 'list', label: 'Films (open in a player)', itemLabel: 'Film', of: { type: 'object', fields: [
+        { key: 'title', type: 'i18n', label: 'Title' },
+        { key: 'video', type: 'text', label: 'Video link (.mp4)' },
+        { key: 'poster', type: 'image', label: 'Cover image' },
+        { key: 'vertical', type: 'bool', label: 'Vertical video (9:16)' },
+      ] } },
+    ] },
+    { group: 'Slides & gallery', fields: [
+      { key: 'slides', type: 'list', label: 'Case study slides (swipeable, 1080×1350)', itemLabel: 'Slide', of: { type: 'object', fields: [{ key: 'src', type: 'image', label: 'Slide' }] } },
+      { key: 'gallery', type: 'list', label: 'Photo gallery', itemLabel: 'Photo', of: { type: 'object', fields: [
+        { key: 'image', type: 'image', label: 'Photo' },
+        { key: 'caption', type: 'i18n', label: 'Caption (optional)' },
       ] } },
     ] },
     { group: 'Results (key figures)', fields: [

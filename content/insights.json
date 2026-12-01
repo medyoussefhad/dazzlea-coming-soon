@@ -352,9 +352,9 @@
     },
     "date": "2026-06-15",
     "readMinutes": 8,
-    "image": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?q=80&w=800",
+    "image": "/assets/work/studio/studio-31.jpg",
     "imageAlt": "Tendances événementiel",
-    "heroImage": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?q=80&w=1400",
+    "heroImage": "/assets/work/studio/studio-31.jpg",
     "blocks": [
       {
         "type": "paragraph",
@@ -550,9 +550,9 @@
     },
     "date": "2026-06-10",
     "readMinutes": 6,
-    "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?q=80&w=600",
+    "image": "/assets/work/xlence/xlence-48.jpg",
     "imageAlt": "ROI Activations de marque",
-    "heroImage": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=1200&q=80",
+    "heroImage": "/assets/work/xlence/xlence-51.jpg",
     "blocks": [
       {
         "type": "paragraph",
@@ -758,7 +758,7 @@
     },
     "date": "2026-06-03",
     "readMinutes": 7,
-    "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=600",
+    "image": "/assets/work/xlence/xlence-49.jpg",
     "imageAlt": "Hub Casablanca",
     "heroImage": "",
     "blocks": [],
@@ -788,7 +788,7 @@
     },
     "date": "2026-05-28",
     "readMinutes": 5,
-    "image": "https://images.unsplash.com/photo-1556761175-b813d53a962e?q=80&w=600",
+    "image": "/assets/work/studio/studio-28.jpg",
     "imageAlt": "Événementiel B2B vs B2C",
     "heroImage": "",
     "blocks": [],

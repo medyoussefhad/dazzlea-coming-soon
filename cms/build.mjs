@@ -58,7 +58,7 @@ function homeCards() {
           </a>
         </div>`).join('');
   return cards + `
-        <div class="grid-card explore-card reveal-fade-up">
+        <div class="grid-card explore-card reveal-fade-up${featured.length % 3 === 1 ? ' span-2' : ''}">
           <div class="explore-content-wrap">
             ${T(L('Nos<br><strong>Réalisations</strong>', 'Our<br><strong>Work</strong>'), 'h2', 'class="experience-title"')}
             ${T(L('Voir le portfolio', 'View all work'), 'a', 'href="portfolio" class="btn btn-outline-white"')}
@@ -142,21 +142,88 @@ function insightsGrid() {
 // ---------------------------------------------------------------- the three business poles
 const POLES = [
   { key: 'marketing', icon: 'fa-solid fa-bullhorn',
-    title: L('Marketing, Communication &amp; Digital', 'Marketing, Communication &amp; Digital'),
-    short: L('Marketing &amp; Communication', 'Marketing &amp; Communication'),
-    desc: L('Stratégie de marque, campagnes 360°, réseaux sociaux, contenus, influence et relations presse.', 'Brand strategy, 360° campaigns, social media, content, influence and press relations.'),
-    chips: [L('Branding', 'Branding'), L('Campagnes 360°', '360° campaigns'), L('Social media', 'Social media'), L('Contenu', 'Content'), L('RP', 'PR')] },
+    title: L('Communication, Digital &amp; Création', 'Communication, Digital &amp; Creative'),
+    short: L('Communication &amp; Digital', 'Communication &amp; Digital'),
+    desc: L('Penser la marque, créer ses contenus et l’amplifier sur tous les canaux.', 'Shaping the brand, creating its content and amplifying it on every channel.'),
+    chips: [L('Branding', 'Branding'), L('Contenus &amp; films', 'Content &amp; films'), L('Web &amp; IA', 'Web &amp; AI'), L('Social media', 'Social media'), L('RP &amp; influence', 'PR &amp; influence')] },
   { key: 'events', icon: 'fa-solid fa-star',
-    title: L('Événementiel, Scénographie, Logistique &amp; Restauration', 'Events, Scenography, Logistics &amp; Catering'),
+    title: L('Événementiel, Expériences, Scénographie, Logistique &amp; Catering', 'Events, Experiences, Scenography, Logistics &amp; Catering'),
     short: L('Événementiel &amp; Scénographie', 'Events &amp; Scenography'),
-    desc: L('Galas, conférences, activations, stands et pavillons, logistique, restauration, goodies et supports de vente.', 'Galas, conferences, activations, stands and pavilions, logistics, catering, goodies and sales devices.'),
-    chips: [L('Événements', 'Events'), L('Scénographie', 'Scenography'), L('Logistique', 'Logistics'), L('Restauration', 'Catering'), L('Goodies &amp; supports de vente', 'Goodies &amp; sales devices')] },
-  { key: 'innovation', icon: 'fa-solid fa-lightbulb',
-    title: L('Innovation, Business Development &amp; Conseil', 'Innovation, Business Development &amp; Consulting'),
-    short: L('Innovation &amp; Conseil', 'Innovation &amp; Consulting'),
-    desc: L('Accès aux marchés, partenariats, sponsoring, nouvelles initiatives et conseil stratégique.', 'Market entry, partnerships, sponsorship, new ventures and strategic consulting.'),
-    chips: [L('Accès marché', 'Market entry'), L('Partenariats', 'Partnerships'), L('Sponsoring', 'Sponsorship'), L('Conseil', 'Consulting')] },
+    desc: L('Concevoir, produire et faire vivre l’événement, du concept au démontage.', 'Designing, producing and bringing events to life, from concept to teardown.'),
+    chips: [L('Événements', 'Events'), L('Scénographie', 'Scenography'), L('Production live', 'Live production'), L('Logistique', 'Logistics'), L('Catering', 'Catering')] },
+  { key: 'innovation', icon: 'fa-solid fa-rocket',
+    title: L('Business Development, Innovation &amp; Consulting', 'Business Development, Innovation &amp; Consulting'),
+    short: L('Business Dev &amp; Innovation', 'Business Dev &amp; Innovation'),
+    desc: L('Engager, mesurer, former, innover et créer de nouveaux relais de croissance.', 'Engaging, measuring, training, innovating and creating new growth drivers.'),
+    chips: [L('Incentive', 'Incentives'), L('Sponsoring', 'Sponsorship'), L('Data &amp; ROI', 'Data &amp; ROI'), L('Formation', 'Training'), L('Conseil', 'Consulting')] },
+  { key: 'retail', icon: 'fa-solid fa-bag-shopping',
+    title: L('Marketing &amp; Retail', 'Marketing &amp; Retail'),
+    short: L('Marketing &amp; Retail', 'Marketing &amp; Retail'),
+    desc: L('Faire vendre la marque sur le terrain : trade, point de vente, activation, objets.', 'Selling the brand in the field: trade, point of sale, activation, merchandise.'),
+    chips: [L('Trade marketing', 'Trade marketing'), L('POSM / PLV', 'POSM'), L('Activation', 'Activation'), L('Goodies', 'Goodies')] },
 ];
+
+// ---------------------------------------------------------------- the 360° offer explorer (content/offer.json)
+const offer = fs.existsSync(path.join(ROOT, 'content/offer.json')) ? readJSON('content/offer.json') : { poles: [] };
+const offerServices = (m) => (m.services || []).filter((s) => offer.showFlagged || !s.flag);
+function offerHTML() {
+  const poles = offer.poles || [];
+  if (!poles.length) return '';
+  const nMetiers = poles.reduce((a, p) => a + p.metiers.length, 0);
+  const nServices = poles.reduce((a, p) => a + p.metiers.reduce((b, m) => b + offerServices(m).length, 0), 0);
+  const svcLabel = nServices >= 250 ? '250+' : `${Math.floor(nServices / 10) * 10}+`;
+  const count = (p) => {
+    const s = p.metiers.reduce((b, m) => b + offerServices(m).length, 0);
+    return L(`${p.metiers.length} métiers · ${s} services`, `${p.metiers.length} specialities · ${s} services`);
+  };
+  const tabs = poles.map((p, i) => `
+          <button type="button" class="offer-tab${i ? '' : ' active'}" role="tab" aria-selected="${i ? 'false' : 'true'}" data-pole="${p.key}" id="offre-tab-${p.key}">
+            <span class="offer-tab-n">${esc(p.n)}</span>
+            <i class="${esc(p.icon)}" aria-hidden="true"></i>
+            ${T(p.name, 'span', 'class="offer-tab-name"')}
+            ${T(count(p), 'span', 'class="offer-tab-count"')}
+          </button>`).join('');
+  const panels = poles.map((p, i) => `
+        <div class="offer-panel" role="tabpanel" data-pole="${p.key}" id="offre-${p.key}"${i ? ' hidden' : ''}>
+          ${T(p.tagline, 'p', 'class="offer-tagline"')}
+          <div class="offer-metiers">${p.metiers.map((m) => {
+            const list = offerServices(m);
+            return `
+            <details class="offer-metier">
+              <summary>
+                <i class="${esc(m.icon)} offer-m-icon" aria-hidden="true"></i>
+                <span class="offer-m-n">${esc(m.n)}</span>
+                ${T(m.name, 'span', 'class="offer-m-name"')}
+                <span class="offer-m-count">${list.length}</span>
+                <i class="fa-solid fa-plus offer-m-toggle" aria-hidden="true"></i>
+              </summary>
+              <ul class="offer-services">${list.map((s) => `
+                ${T(s, 'li')}`).join('')}
+              </ul>
+            </details>`;
+          }).join('')}
+          </div>
+        </div>`).join('');
+  return `
+      <div class="sv-inner offer-inner">
+        <div class="offer-head reveal-fade-up">
+          <div>
+            ${T(L('L’offre 360°', 'The 360° offer'), 'span', 'class="kicker"')}
+            ${T(L(`${poles.length} pôles · ${nMetiers} métiers · <span>${svcLabel} services</span>`, `${poles.length} poles · ${nMetiers} specialities · <span>${svcLabel} services</span>`), 'h2', 'class="sv-title"')}
+            ${T(L('De la marque au point de vente, de l’idée à l’événement. Choisissez un pôle, ouvrez un métier — ou cherchez directement un service.', 'From brand to point of sale, from idea to event. Pick a pole, open a speciality — or search for a service directly.'), 'p', 'class="sv-lede"')}
+          </div>
+          <label class="offer-search">
+            <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+            <input type="search" autocomplete="off" data-ph-fr="Rechercher un service : drone, stand, goodies…" data-ph-en="Search a service: drone, booth, goodies…" placeholder="Search a service: drone, booth, goodies…" aria-label="Search a service">
+          </label>
+        </div>
+        <div class="offer-tabs" role="tablist">${tabs}
+        </div>
+        <div class="offer-results" hidden></div>
+        <div class="offer-panels">${panels}
+        </div>
+      </div>`;
+}
 const poleCount = (k) => cases.filter((w) => (w.categories || []).includes(k)).length;
 
 function polesHTML() {
@@ -270,6 +337,132 @@ function contactDetails() {
             `;
 }
 
+// ---------------------------------------------------------------- case study extras: story chapters, reel, slides, films, gallery
+const srcOf = (x) => (typeof x === 'string' ? x : (x && x.src) || '');
+function caseExtras(w) {
+  const out = [];
+  const chapters = (w.chapters || []).filter((c) => (c.images || []).length || pick(c.title, 'en'));
+  if (chapters.length) {
+    out.push(`
+    <section class="story" aria-label="Story">
+      <div class="story-inner">
+        <div class="story-rail">
+          <div class="story-sticky">
+            ${T(L('L’histoire', 'The story'), 'span', 'class="kicker"')}
+            <ol class="story-steps">${chapters.map((c, k) => `
+              <li class="story-step${k ? '' : ' is-active'}" data-step="${k}">
+                ${T(c.label, 'span', 'class="story-label"')}
+                ${T(c.title, 'h3', 'class="story-title"')}
+                ${T(c.text, 'p', 'class="story-text"')}
+              </li>`).join('')}
+            </ol>
+            <div class="story-progress"><span></span></div>
+          </div>
+        </div>
+        <div class="story-media">${chapters.map((c, k) => `
+          <figure class="story-frame" data-step="${k}">
+            ${T(c.label, 'figcaption', 'class="story-frame-label"')}
+            ${(c.images || []).map(srcOf).filter(Boolean).map((src, j) => `<img src="${esc(src)}" alt="${esc(strip(pick(c.title, 'en')))}" loading="lazy" class="story-img${j ? ' story-img-2' : ''}" data-lightbox="story">`).join('')}
+            <div class="story-mobile-text">${T(c.title, 'h3', 'class="story-title"')}${T(c.text, 'p', 'class="story-text"')}</div>
+          </figure>`).join('')}
+        </div>
+      </div>
+    </section>`);
+  }
+  if (w.reel && w.reel.video) {
+    out.push(`
+    <section class="reel-band">
+      <div class="reel-inner">
+        <div class="reel-copy">
+          ${T(L('Le film', 'The film'), 'span', 'class="kicker"')}
+          ${T(w.reel.title || L('Le best-of', 'The best-of'), 'h2', 'class="sv-title"')}
+          ${T(L('Appuyez sur le son : la soirée, en format reel, telle que vue sur les réseaux.', 'Turn the sound on: the night as a reel, just as it ran on social media.'), 'p', 'class="sv-lede"')}
+        </div>
+        <div class="phone">
+          <video class="phone-video" src="${esc(w.reel.video)}" poster="${esc(w.reel.poster || '')}" playsinline muted loop preload="metadata" data-autoplay-visible></video>
+          <button type="button" class="phone-sound" aria-label="Sound"><i class="fa-solid fa-volume-xmark" aria-hidden="true"></i></button>
+        </div>
+      </div>
+    </section>`);
+  }
+  if ((w.slides || []).length) {
+    out.push(`
+    <section class="slides-band">
+      <div class="slides-head">
+        ${T(L('Le cas en slides', 'The case in slides'), 'span', 'class="kicker"')}
+        <div class="slides-nav"><button type="button" class="slides-prev" aria-label="Previous"><i class="fa-solid fa-arrow-left"></i></button><button type="button" class="slides-next" aria-label="Next"><i class="fa-solid fa-arrow-right"></i></button></div>
+      </div>
+      <div class="slides-track" tabindex="0">${w.slides.map(srcOf).filter(Boolean).map((src, k) => `
+        <img src="${esc(src)}" alt="Slide ${k + 1}" loading="lazy" width="1080" height="1350" data-lightbox="slides">`).join('')}
+      </div>
+    </section>`);
+  }
+  if ((w.films || []).length) {
+    out.push(`
+    <section class="films-band">
+      <div class="films-inner">
+        ${T(L('Films', 'Films'), 'span', 'class="kicker"')}
+        <div class="films-grid">${w.films.map((f) => `
+          <button type="button" class="film-card${f.vertical ? ' is-vertical' : ''}" data-film="${esc(f.video)}" data-vertical="${f.vertical ? '1' : '0'}">
+            <img src="${esc(f.poster || '')}" alt="${esc(pick(f.title, 'en'))}" loading="lazy">
+            <span class="film-play"><i class="fa-solid fa-play" aria-hidden="true"></i></span>
+            ${T(f.title, 'span', 'class="film-title"')}
+          </button>`).join('')}
+        </div>
+      </div>
+    </section>`);
+  }
+  if ((w.gallery || []).length) {
+    out.push(`
+    <section class="gallery-band">
+      <div class="gallery-inner">
+        ${T(L('En images', 'In pictures'), 'span', 'class="kicker"')}
+        <div class="masonry">${w.gallery.map((g) => `
+          <figure class="masonry-item"><img src="${esc(g.image)}" alt="${esc(pick(g.caption, 'en') || w.name)}" loading="lazy" data-lightbox="gallery">${pick(g.caption, 'en') ? T(g.caption, 'figcaption') : ''}</figure>`).join('')}
+        </div>
+      </div>
+    </section>`);
+  }
+  return out.join('\n');
+}
+
+// ---------------------------------------------------------------- Work page: films wall + "in pictures" mosaic
+function filmsWall() {
+  const films = [];
+  for (const w of cases) {
+    if (w.reel && w.reel.video) films.push({ title: w.reel.title || L('Best-of', 'Best-of'), video: w.reel.video, poster: w.reel.poster, vertical: true, w });
+    for (const f of w.films || []) films.push({ ...f, w });
+  }
+  if (!films.length) return '';
+  return `
+          <div class="wf-head">
+            ${T(L('Films', 'Films'), 'span', 'class="kicker"')}
+            ${T(L('Nos projets, en mouvement', 'Our projects, in motion'), 'h2', 'class="section-intro-title"')}
+          </div>
+          <div class="wf-grid">${films.map((f) => `
+            <figure class="wf-item${f.vertical ? ' is-vertical' : ''}">
+              <button type="button" class="film-card${f.vertical ? ' is-vertical' : ''}" data-film="${esc(f.video)}" data-vertical="${f.vertical ? '1' : '0'}">
+                <img src="${esc(f.poster || '')}" alt="${esc(pick(f.title, 'en'))}" loading="lazy">
+                <span class="film-play"><i class="fa-solid fa-play" aria-hidden="true"></i></span>
+                ${T(f.title, 'span', 'class="film-title"')}
+              </button>
+              <figcaption><a href="case-${f.w.slug}">${esc(f.w.client || f.w.name)} <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></figcaption>
+            </figure>`).join('')}
+          </div>`;
+}
+function showcaseHTML() {
+  const items = site.showcase || [];
+  if (!items.length) return '';
+  return `
+          <div class="wf-head">
+            ${T(L('En images', 'In pictures'), 'span', 'class="kicker"')}
+            ${T(L('Notre savoir-faire, sur le terrain', 'Our craft, in the field'), 'h2', 'class="section-intro-title"')}
+          </div>
+          <div class="masonry">${items.map((g) => `
+            <figure class="masonry-item"><img src="${esc(g.image)}" alt="${esc(pick(g.tag, 'en'))}" loading="lazy" data-lightbox="showcase">${T(g.tag, 'figcaption')}</figure>`).join('')}
+          </div>`;
+}
+
 function caseMain(w, i) {
   const next = cases[(i + 1) % cases.length];
   const tags = (w.hero?.tags || []).map((t) => T(t, 'span', 'class="page-tag"')).join('\n          ');
@@ -331,7 +524,7 @@ function caseMain(w, i) {
     </div>
 
     <div class="gate-area gate-case" data-gate>
-    <div class="case-intro">
+    <div class="case-intro${(w.intro?.paragraphs || []).length ? '' : ' is-compact'}">
       <div class="case-intro-grid">
         <div class="case-intro-text">
           ${T(w.intro?.label, 'span', 'class="section-label"')}
@@ -347,6 +540,7 @@ function caseMain(w, i) {
     <div class="case-sections">${rows}
     </div>
 ${kpis}
+${caseExtras(w)}
     </div>
     <div class="next-project">
       <div class="next-project-inner">
@@ -557,6 +751,10 @@ function render(page, lang) {
   root.querySelectorAll('[data-cms="poles"]').forEach((n) => n.set_content(polesHTML()));
   root.querySelectorAll('[data-cms="work-filters"]').forEach((n) => n.set_content(workFilters()));
   root.querySelectorAll('[data-cms="clients"]').forEach((n) => n.set_content(clientsHTML()));
+  root.querySelectorAll('[data-cms="films"]').forEach((n) => n.set_content(filmsWall()));
+  root.querySelectorAll('[data-cms="showcase"]').forEach((n) => n.set_content(showcaseHTML()));
+  root.querySelectorAll('[data-cms="offer"]').forEach((n) => n.set_content(offerHTML()));
+  root.querySelectorAll('[data-ph-' + lang + ']').forEach((n) => n.setAttribute('placeholder', n.getAttribute('data-ph-' + lang)));
   root.querySelectorAll('[data-gate]').forEach((n, i) => n.insertAdjacentHTML('beforeend', gateHTML(`${page.name}-${i}`)));
   root.querySelectorAll('ul.footer-contact-list').forEach((u) => u.set_content(footerContact()));
   root.querySelectorAll('.footer-about-col .social-icons, .mobile-nav-social').forEach((u) => u.set_content(socialIcons()));
@@ -605,9 +803,9 @@ function render(page, lang) {
 fs.rmSync(DIST, { recursive: true, force: true });
 fs.mkdirSync(path.join(DIST, 'fr'), { recursive: true });
 
-const SKIP = new Set(['dist', 'node_modules', 'cms', 'api', 'content', '.git', '.vercel', '.claude', 'package.json', 'package-lock.json', 'vercel.json', 'Wodz', 'dazzle & connect', 'README.md', '.gitignore', '.env', '.env.local', 'robots.txt', 'sitemap.xml']);
+const SKIP = new Set(['dist', 'node_modules', 'cms', 'api', 'content', '.git', '.vercel', '.claude', 'package.json', 'package-lock.json', 'vercel.json', 'Wodz', 'dazzle & connect', 'Référence', 'Case study', 'README.md', '.gitignore', '.env', '.env.local', 'robots.txt', 'sitemap.xml']);
 for (const f of fs.readdirSync(ROOT)) {
-  if (SKIP.has(f) || f.endsWith('.html') || f.startsWith('.')) continue;
+  if (SKIP.has(f) || f.endsWith('.html') || f.startsWith('.') || /.jpe?g$/i.test(f)) continue;
   fs.cpSync(path.join(ROOT, f), path.join(DIST, f), { recursive: true });
 }
 

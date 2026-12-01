@@ -1,0 +1,1442 @@
+{
+  "_note": "Source: Dazzlea 360° — Nos 4 pôles 2026 + Présentation des services 2026. \"flag\" = internal marker from the PDF (statuts = à ajouter aux statuts, autorisation = autorisation à vérifier); never displayed.",
+  "showFlagged": false,
+  "poles": [
+    {
+      "key": "communication",
+      "n": "01",
+      "icon": "fa-solid fa-bullhorn",
+      "name": {
+        "fr": "Communication, digital & création",
+        "en": "Communication, digital & creative"
+      },
+      "tagline": {
+        "fr": "Penser la marque, créer ses contenus et l’amplifier sur tous les canaux.",
+        "en": "Shaping the brand, creating its content and amplifying it on every channel."
+      },
+      "metiers": [
+        {
+          "n": "1.1",
+          "icon": "fa-solid fa-bullseye",
+          "name": {
+            "fr": "Stratégie et conseil",
+            "en": "Strategy & consulting"
+          },
+          "services": [
+            {
+              "fr": "Audit de communication et de marque",
+              "en": "Communication & brand audit"
+            },
+            {
+              "fr": "Stratégie et plateforme de marque",
+              "en": "Brand strategy & platform"
+            },
+            {
+              "fr": "Plan de communication annuel",
+              "en": "Annual communication plan"
+            },
+            {
+              "fr": "Communication institutionnelle",
+              "en": "Corporate communication"
+            },
+            {
+              "fr": "Communication interne et marque employeur",
+              "en": "Internal communication & employer branding"
+            },
+            {
+              "fr": "Communication RSE et impact",
+              "en": "CSR & impact communication"
+            },
+            {
+              "fr": "Communication de crise",
+              "en": "Crisis communication",
+              "flag": "statuts"
+            },
+            {
+              "fr": "Accompagnement des dirigeants",
+              "en": "Executive advisory"
+            },
+            {
+              "fr": "Communication financière",
+              "en": "Financial communication",
+              "flag": "statuts"
+            },
+            {
+              "fr": "Stratégie de levée de fonds",
+              "en": "Fundraising strategy"
+            }
+          ]
+        },
+        {
+          "n": "1.2",
+          "icon": "fa-solid fa-gem",
+          "name": {
+            "fr": "Branding et identité visuelle",
+            "en": "Branding & visual identity"
+          },
+          "services": [
+            {
+              "fr": "Naming",
+              "en": "Naming"
+            },
+            {
+              "fr": "Logo et identité visuelle",
+              "en": "Logo & visual identity"
+            },
+            {
+              "fr": "Charte graphique et brand book",
+              "en": "Brand guidelines & brand book"
+            },
+            {
+              "fr": "Identité d’événement et key visual",
+              "en": "Event identity & key visual"
+            },
+            {
+              "fr": "Packaging",
+              "en": "Packaging"
+            },
+            {
+              "fr": "Signalétique et identité des lieux",
+              "en": "Signage & place identity"
+            },
+            {
+              "fr": "Refonte de marque",
+              "en": "Rebranding"
+            }
+          ]
+        },
+        {
+          "n": "1.3",
+          "icon": "fa-solid fa-pen-nib",
+          "name": {
+            "fr": "Création graphique et éditoriale",
+            "en": "Graphic & editorial design"
+          },
+          "services": [
+            {
+              "fr": "Supports print : affiches, flyers, brochures",
+              "en": "Print: posters, flyers, brochures"
+            },
+            {
+              "fr": "Magazines, rapports annuels, livres",
+              "en": "Magazines, annual reports, books"
+            },
+            {
+              "fr": "Company profile et plaquettes",
+              "en": "Company profiles & brochures"
+            },
+            {
+              "fr": "Design de présentations et keynotes",
+              "en": "Presentation & keynote design"
+            },
+            {
+              "fr": "Copywriting et rédaction",
+              "en": "Copywriting"
+            },
+            {
+              "fr": "Illustration et design 3D",
+              "en": "Illustration & 3D design"
+            },
+            {
+              "fr": "Infographies et data visualisation",
+              "en": "Infographics & data visualisation"
+            },
+            {
+              "fr": "Traduction FR · AR · EN · AMZ",
+              "en": "Translation FR · AR · EN · AMZ"
+            }
+          ]
+        },
+        {
+          "n": "1.4",
+          "icon": "fa-solid fa-camera",
+          "name": {
+            "fr": "Production audiovisuelle",
+            "en": "Audiovisual production"
+          },
+          "services": [
+            {
+              "fr": "Films institutionnels et de marque",
+              "en": "Corporate & brand films"
+            },
+            {
+              "fr": "Films publicitaires et spots",
+              "en": "Commercials & spots"
+            },
+            {
+              "fr": "Motion design et animation",
+              "en": "Motion design & animation"
+            },
+            {
+              "fr": "Photographie",
+              "en": "Photography"
+            },
+            {
+              "fr": "Captation et aftermovies",
+              "en": "Event filming & aftermovies"
+            },
+            {
+              "fr": "Contenus courts : reels, TikTok",
+              "en": "Short-form content: reels, TikTok"
+            },
+            {
+              "fr": "Podcasts, jingles, voix off",
+              "en": "Podcasts, jingles, voice-over"
+            },
+            {
+              "fr": "Prises de vue par drone",
+              "en": "Drone filming",
+              "flag": "autorisation"
+            },
+            {
+              "fr": "Contenus générés par IA",
+              "en": "AI-generated content"
+            }
+          ]
+        },
+        {
+          "n": "1.5",
+          "icon": "fa-solid fa-code",
+          "name": {
+            "fr": "Développement web et applications",
+            "en": "Web & app development"
+          },
+          "services": [
+            {
+              "fr": "Sites vitrines et institutionnels",
+              "en": "Showcase & corporate websites"
+            },
+            {
+              "fr": "Sites d’événement et landing pages",
+              "en": "Event websites & landing pages"
+            },
+            {
+              "fr": "Sites e-commerce et paiement",
+              "en": "E-commerce & payment websites"
+            },
+            {
+              "fr": "Applications mobiles",
+              "en": "Mobile apps"
+            },
+            {
+              "fr": "Plateformes, extranets et intranets",
+              "en": "Platforms, extranets & intranets"
+            },
+            {
+              "fr": "UX/UI design",
+              "en": "UX/UI design"
+            },
+            {
+              "fr": "Référencement naturel (SEO)",
+              "en": "Search engine optimisation (SEO)"
+            },
+            {
+              "fr": "Visibilité dans les moteurs IA",
+              "en": "Visibility in AI search engines"
+            },
+            {
+              "fr": "Hébergement et maintenance",
+              "en": "Hosting & maintenance"
+            }
+          ]
+        },
+        {
+          "n": "1.6",
+          "icon": "fa-solid fa-microchip",
+          "name": {
+            "fr": "Technology et intégration IA",
+            "en": "Technology & AI integration"
+          },
+          "services": [
+            {
+              "fr": "Intégration de l’IA dans le marketing",
+              "en": "AI in marketing"
+            },
+            {
+              "fr": "Agents et chatbots",
+              "en": "AI agents & chatbots"
+            },
+            {
+              "fr": "Automatisation et CRM",
+              "en": "Automation & CRM"
+            },
+            {
+              "fr": "Contenus et visuels générés par IA",
+              "en": "AI-generated content & visuals"
+            },
+            {
+              "fr": "Creative tech : bornes, photobooths, AR / VR",
+              "en": "Creative tech: kiosks, photobooths, AR / VR"
+            },
+            {
+              "fr": "Tableaux de bord et data",
+              "en": "Dashboards & data"
+            },
+            {
+              "fr": "Formation des équipes à l’IA",
+              "en": "AI training for teams"
+            },
+            {
+              "fr": "Plateforme d’événements hybrides en marque blanche",
+              "en": "White-label hybrid event platform"
+            }
+          ]
+        },
+        {
+          "n": "1.7",
+          "icon": "fa-solid fa-comments",
+          "name": {
+            "fr": "Réseaux sociaux et CRM",
+            "en": "Social media & CRM"
+          },
+          "services": [
+            {
+              "fr": "Stratégie social media",
+              "en": "Social media strategy"
+            },
+            {
+              "fr": "Community management",
+              "en": "Community management"
+            },
+            {
+              "fr": "Calendrier et production de contenus",
+              "en": "Content calendar & production"
+            },
+            {
+              "fr": "Couverture live des événements",
+              "en": "Live event coverage"
+            },
+            {
+              "fr": "Social listening et veille",
+              "en": "Social listening & monitoring"
+            },
+            {
+              "fr": "Gestion de l’e-réputation",
+              "en": "Online reputation management"
+            },
+            {
+              "fr": "Stratégie éditoriale multicanal",
+              "en": "Multichannel editorial strategy"
+            },
+            {
+              "fr": "Emailing et SMS marketing",
+              "en": "Email & SMS marketing"
+            },
+            {
+              "fr": "Service client sur les réseaux sociaux",
+              "en": "Social customer care"
+            }
+          ]
+        },
+        {
+          "n": "1.8",
+          "icon": "fa-solid fa-rectangle-ad",
+          "name": {
+            "fr": "Publicité et médias",
+            "en": "Advertising & media"
+          },
+          "services": [
+            {
+              "fr": "Campagnes publicitaires 360°",
+              "en": "360° advertising campaigns"
+            },
+            {
+              "fr": "Publicité en ligne : SEA et social ads",
+              "en": "Online advertising: SEA & social ads"
+            },
+            {
+              "fr": "Conseil et planning média",
+              "en": "Media consulting & planning"
+            },
+            {
+              "fr": "Achat d’espace",
+              "en": "Media buying"
+            },
+            {
+              "fr": "Affichage urbain et DOOH",
+              "en": "Out-of-home & DOOH"
+            },
+            {
+              "fr": "Régie publicitaire",
+              "en": "Advertising sales house"
+            },
+            {
+              "fr": "Marketing de performance",
+              "en": "Performance marketing"
+            },
+            {
+              "fr": "Retail media",
+              "en": "Retail media"
+            }
+          ]
+        },
+        {
+          "n": "1.9",
+          "icon": "fa-solid fa-newspaper",
+          "name": {
+            "fr": "Relations presse et influence",
+            "en": "Press relations & influence"
+          },
+          "services": [
+            {
+              "fr": "Relations presse",
+              "en": "Press relations"
+            },
+            {
+              "fr": "Communiqués et dossiers de presse",
+              "en": "Press releases & press kits"
+            },
+            {
+              "fr": "Conférences et voyages de presse",
+              "en": "Press conferences & press trips"
+            },
+            {
+              "fr": "Marketing d’influence",
+              "en": "Influencer marketing"
+            },
+            {
+              "fr": "Relations publiques et institutionnelles",
+              "en": "Public & institutional relations"
+            },
+            {
+              "fr": "Affaires publiques",
+              "en": "Public affairs",
+              "flag": "statuts"
+            },
+            {
+              "fr": "Revue de presse et veille médias",
+              "en": "Press reviews & media monitoring"
+            },
+            {
+              "fr": "Media training",
+              "en": "Media training"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "events",
+      "n": "02",
+      "icon": "fa-solid fa-star",
+      "name": {
+        "fr": "Événementiel, expériences, scénographie, logistique & catering",
+        "en": "Events, experiences, scenography, logistics & catering"
+      },
+      "tagline": {
+        "fr": "Concevoir, produire et faire vivre l’événement, du concept au démontage.",
+        "en": "Designing, producing and bringing events to life, from concept to teardown."
+      },
+      "metiers": [
+        {
+          "n": "2.1",
+          "icon": "fa-solid fa-compass-drafting",
+          "name": {
+            "fr": "Conseil et conception",
+            "en": "Consulting & design"
+          },
+          "services": [
+            {
+              "fr": "Stratégie événementielle",
+              "en": "Event strategy"
+            },
+            {
+              "fr": "Concept créatif et thème",
+              "en": "Creative concept & theme"
+            },
+            {
+              "fr": "Recherche et réservation de lieux",
+              "en": "Venue sourcing & booking"
+            },
+            {
+              "fr": "Budget, rétroplanning et pilotage",
+              "en": "Budget, planning & project management"
+            },
+            {
+              "fr": "Programme annuel d’événements",
+              "en": "Annual event programme"
+            },
+            {
+              "fr": "Études techniques et cahiers des charges",
+              "en": "Technical studies & specifications"
+            },
+            {
+              "fr": "Relance d’événements existants",
+              "en": "Relaunching existing events"
+            },
+            {
+              "fr": "Audit de maturité digitale",
+              "en": "Digital maturity audit"
+            }
+          ]
+        },
+        {
+          "n": "2.2",
+          "icon": "fa-solid fa-briefcase",
+          "name": {
+            "fr": "Événements d’entreprise",
+            "en": "Corporate events"
+          },
+          "services": [
+            {
+              "fr": "Conventions et kickoffs commerciaux",
+              "en": "Conventions & sales kick-offs"
+            },
+            {
+              "fr": "Séminaires et hors-sites",
+              "en": "Seminars & off-sites"
+            },
+            {
+              "fr": "Lancements de produits",
+              "en": "Product launches"
+            },
+            {
+              "fr": "Inaugurations",
+              "en": "Inaugurations"
+            },
+            {
+              "fr": "Soirées d’entreprise et dîners de gala",
+              "en": "Corporate parties & gala dinners"
+            },
+            {
+              "fr": "Team building",
+              "en": "Team building"
+            },
+            {
+              "fr": "Assemblées générales",
+              "en": "General meetings"
+            },
+            {
+              "fr": "Roadshows et tournées",
+              "en": "Roadshows & tours"
+            },
+            {
+              "fr": "Remises de prix et trophées",
+              "en": "Awards & trophy ceremonies"
+            },
+            {
+              "fr": "Anniversaires d’entreprise",
+              "en": "Company anniversaries"
+            },
+            {
+              "fr": "Dévoilements de véhicules et de produits",
+              "en": "Vehicle & product reveals"
+            },
+            {
+              "fr": "Ride & drive",
+              "en": "Ride & drive"
+            },
+            {
+              "fr": "Watch parties et événements multi-villes",
+              "en": "Watch parties & multi-city events"
+            }
+          ]
+        },
+        {
+          "n": "2.3",
+          "icon": "fa-solid fa-landmark",
+          "name": {
+            "fr": "Institutionnel et professionnel",
+            "en": "Institutional & professional"
+          },
+          "services": [
+            {
+              "fr": "Conférences, congrès et forums",
+              "en": "Conferences, congresses & forums"
+            },
+            {
+              "fr": "Sommets et rencontres de haut niveau",
+              "en": "Summits & high-level meetings"
+            },
+            {
+              "fr": "Cérémonies officielles",
+              "en": "Official ceremonies"
+            },
+            {
+              "fr": "Salons et foires commerciales",
+              "en": "Trade shows & fairs"
+            },
+            {
+              "fr": "Journées portes ouvertes",
+              "en": "Open days"
+            },
+            {
+              "fr": "Événements virtuels et hybrides",
+              "en": "Virtual & hybrid events"
+            },
+            {
+              "fr": "Speed networking et rencontres B2B",
+              "en": "Speed networking & B2B meetings"
+            },
+            {
+              "fr": "Remises de diplômes",
+              "en": "Graduation ceremonies"
+            },
+            {
+              "fr": "Gestion globale d’un programme de réunions",
+              "en": "End-to-end meetings programme management"
+            }
+          ]
+        },
+        {
+          "n": "2.4",
+          "icon": "fa-solid fa-music",
+          "name": {
+            "fr": "Grand public, culture et sport",
+            "en": "Public, culture & sport"
+          },
+          "services": [
+            {
+              "fr": "Festivals et concerts",
+              "en": "Festivals & concerts"
+            },
+            {
+              "fr": "Spectacles et shows",
+              "en": "Shows & performances"
+            },
+            {
+              "fr": "Cérémonies d’ouverture et de clôture",
+              "en": "Opening & closing ceremonies"
+            },
+            {
+              "fr": "Événements sportifs et fan zones",
+              "en": "Sports events & fan zones"
+            },
+            {
+              "fr": "Esports et gaming",
+              "en": "Esports & gaming"
+            },
+            {
+              "fr": "Expositions culturelles",
+              "en": "Cultural exhibitions"
+            },
+            {
+              "fr": "Événements associatifs et caritatifs",
+              "en": "Community & charity events"
+            },
+            {
+              "fr": "Défilés de mode",
+              "en": "Fashion shows"
+            },
+            {
+              "fr": "Camps de créateurs",
+              "en": "Creator camps"
+            }
+          ]
+        },
+        {
+          "n": "2.5",
+          "icon": "fa-solid fa-champagne-glasses",
+          "name": {
+            "fr": "Événements privés",
+            "en": "Private events"
+          },
+          "services": [
+            {
+              "fr": "Mariages",
+              "en": "Weddings"
+            },
+            {
+              "fr": "Anniversaires et célébrations",
+              "en": "Birthdays & celebrations"
+            },
+            {
+              "fr": "Soirées privées",
+              "en": "Private parties"
+            },
+            {
+              "fr": "Événements de destination",
+              "en": "Destination events"
+            },
+            {
+              "fr": "Fiançailles, henné et traditions",
+              "en": "Engagements, henna & traditional ceremonies"
+            }
+          ]
+        },
+        {
+          "n": "2.6",
+          "icon": "fa-solid fa-vr-cardboard",
+          "name": {
+            "fr": "Expériences immersives et pop-up",
+            "en": "Immersive experiences & pop-ups"
+          },
+          "services": [
+            {
+              "fr": "Pop-up stores",
+              "en": "Pop-up stores"
+            },
+            {
+              "fr": "Expériences immersives AR / VR",
+              "en": "Immersive AR / VR experiences"
+            },
+            {
+              "fr": "Installations artistiques",
+              "en": "Art installations"
+            },
+            {
+              "fr": "Événements presse et influenceurs",
+              "en": "Press & influencer events"
+            },
+            {
+              "fr": "Coups de com",
+              "en": "PR stunts"
+            }
+          ]
+        },
+        {
+          "n": "2.7",
+          "icon": "fa-solid fa-store",
+          "name": {
+            "fr": "Salons, stands et pavillons",
+            "en": "Trade shows, booths & pavilions"
+          },
+          "services": [
+            {
+              "fr": "Conception de stands 2D et 3D",
+              "en": "2D & 3D booth design"
+            },
+            {
+              "fr": "Fabrication et montage de stands",
+              "en": "Booth fabrication & installation"
+            },
+            {
+              "fr": "Pavillons nationaux et régionaux",
+              "en": "National & regional pavilions"
+            },
+            {
+              "fr": "Accompagnement des exposants",
+              "en": "Exhibitor support"
+            },
+            {
+              "fr": "Stockage et réemploi des stands",
+              "en": "Booth storage & reuse"
+            }
+          ]
+        },
+        {
+          "n": "2.8",
+          "icon": "fa-solid fa-lightbulb",
+          "name": {
+            "fr": "Technique et production live",
+            "en": "Technical & live production"
+          },
+          "services": [
+            {
+              "fr": "Sonorisation",
+              "en": "Sound"
+            },
+            {
+              "fr": "Éclairage",
+              "en": "Lighting"
+            },
+            {
+              "fr": "Vidéo et écrans LED",
+              "en": "Video & LED screens"
+            },
+            {
+              "fr": "Mapping vidéo",
+              "en": "Video mapping"
+            },
+            {
+              "fr": "Scènes, structures et rigging",
+              "en": "Stages, structures & rigging"
+            },
+            {
+              "fr": "Interprétariat simultané",
+              "en": "Simultaneous interpretation",
+              "flag": "statuts"
+            },
+            {
+              "fr": "Streaming et broadcast",
+              "en": "Streaming & broadcast"
+            },
+            {
+              "fr": "Effets spéciaux",
+              "en": "Special effects"
+            },
+            {
+              "fr": "Feux d’artifice et pyrotechnie",
+              "en": "Fireworks & pyrotechnics",
+              "flag": "autorisation"
+            },
+            {
+              "fr": "Spectacles de drones",
+              "en": "Drone shows",
+              "flag": "autorisation"
+            },
+            {
+              "fr": "Régie générale et direction technique",
+              "en": "Stage management & technical direction"
+            },
+            {
+              "fr": "Location de matériel technique",
+              "en": "Technical equipment rental"
+            },
+            {
+              "fr": "Coaching des intervenants et keynotes",
+              "en": "Speaker & keynote coaching"
+            },
+            {
+              "fr": "Spectacles d’eau et œuvres monumentales",
+              "en": "Water shows & monumental works"
+            }
+          ]
+        },
+        {
+          "n": "2.9",
+          "icon": "fa-solid fa-couch",
+          "name": {
+            "fr": "Animation, décoration et aménagement événementiel",
+            "en": "Entertainment, decor & event fit-out"
+          },
+          "services": [
+            {
+              "fr": "Animation d’événements : DJ, animateurs, jeux",
+              "en": "Event entertainment: DJs, hosts, games"
+            },
+            {
+              "fr": "Scénographie",
+              "en": "Scenography"
+            },
+            {
+              "fr": "Décors et infodécors",
+              "en": "Sets & printed décor"
+            },
+            {
+              "fr": "Mobilier éphémère",
+              "en": "Temporary furniture"
+            },
+            {
+              "fr": "Floral et art de la table",
+              "en": "Florals & table design"
+            },
+            {
+              "fr": "Signalétique d’événement",
+              "en": "Event signage"
+            },
+            {
+              "fr": "Aménagement d’espaces professionnels",
+              "en": "Professional space fit-out"
+            },
+            {
+              "fr": "Aménagement résidentiel",
+              "en": "Residential fit-out"
+            },
+            {
+              "fr": "Tentes, chapiteaux et espaces extérieurs",
+              "en": "Tents, marquees & outdoor spaces"
+            },
+            {
+              "fr": "Showrooms et centres d’expérience client",
+              "en": "Showrooms & customer experience centres"
+            },
+            {
+              "fr": "Installations permanentes",
+              "en": "Permanent installations"
+            }
+          ]
+        },
+        {
+          "n": "2.10",
+          "icon": "fa-solid fa-masks-theater",
+          "name": {
+            "fr": "Direction artistique et talents",
+            "en": "Art direction & talent"
+          },
+          "services": [
+            {
+              "fr": "Direction artistique d’événements",
+              "en": "Event art direction"
+            },
+            {
+              "fr": "Mise en scène et chorégraphie",
+              "en": "Staging & choreography"
+            },
+            {
+              "fr": "Programmation artistique",
+              "en": "Artistic programming"
+            },
+            {
+              "fr": "Booking d’artistes et têtes d’affiche",
+              "en": "Artist & headliner booking",
+              "flag": "statuts"
+            },
+            {
+              "fr": "Maîtres de cérémonie",
+              "en": "Masters of ceremony",
+              "flag": "statuts"
+            },
+            {
+              "fr": "Conférenciers et intervenants",
+              "en": "Speakers & presenters"
+            },
+            {
+              "fr": "Casting",
+              "en": "Casting",
+              "flag": "statuts"
+            },
+            {
+              "fr": "Talents digitaux : streamers, gamers",
+              "en": "Digital talent: streamers, gamers"
+            }
+          ]
+        },
+        {
+          "n": "2.11",
+          "icon": "fa-solid fa-id-card",
+          "name": {
+            "fr": "Accueil et participants",
+            "en": "Guest welcome & attendees"
+          },
+          "services": [
+            {
+              "fr": "Invitations et gestion des invités",
+              "en": "Invitations & guest management",
+              "flag": "statuts"
+            },
+            {
+              "fr": "Inscriptions et billetterie",
+              "en": "Registration & ticketing",
+              "flag": "statuts"
+            },
+            {
+              "fr": "Accréditations et badging",
+              "en": "Accreditation & badging",
+              "flag": "statuts"
+            },
+            {
+              "fr": "Hôtesses et accueil",
+              "en": "Hostesses & welcome",
+              "flag": "statuts"
+            },
+            {
+              "fr": "Protocole et accueil VIP",
+              "en": "Protocol & VIP welcome",
+              "flag": "statuts"
+            },
+            {
+              "fr": "Application d’événement",
+              "en": "Event app"
+            },
+            {
+              "fr": "Gestion de contenu scientifique",
+              "en": "Scientific content management"
+            },
+            {
+              "fr": "Modération de sessions",
+              "en": "Session moderation"
+            },
+            {
+              "fr": "Staffing événementiel",
+              "en": "Event staffing",
+              "flag": "autorisation"
+            }
+          ]
+        },
+        {
+          "n": "2.12",
+          "icon": "fa-solid fa-truck-fast",
+          "name": {
+            "fr": "Logistique, transport et F&B",
+            "en": "Logistics, transport & F&B"
+          },
+          "services": [
+            {
+              "fr": "Montage et démontage",
+              "en": "Set-up & teardown"
+            },
+            {
+              "fr": "Transport de matériel et stockage",
+              "en": "Equipment transport & storage"
+            },
+            {
+              "fr": "Transport de personnes et navettes",
+              "en": "Passenger transport & shuttles",
+              "flag": "autorisation"
+            },
+            {
+              "fr": "Hébergement",
+              "en": "Accommodation",
+              "flag": "autorisation"
+            },
+            {
+              "fr": "Billets d’avion et voyages",
+              "en": "Flights & travel",
+              "flag": "autorisation"
+            },
+            {
+              "fr": "Traiteur et food & beverage",
+              "en": "Catering & food and beverage"
+            },
+            {
+              "fr": "Location de matériel horeca",
+              "en": "Hospitality equipment rental"
+            },
+            {
+              "fr": "Sécurité et secours",
+              "en": "Security & first aid",
+              "flag": "statuts"
+            },
+            {
+              "fr": "Autorisations administratives",
+              "en": "Administrative permits"
+            },
+            {
+              "fr": "Gestion des déchets et nettoyage",
+              "en": "Waste management & cleaning"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "innovation",
+      "n": "03",
+      "icon": "fa-solid fa-rocket",
+      "name": {
+        "fr": "Business development, innovation & consulting",
+        "en": "Business development, innovation & consulting"
+      },
+      "tagline": {
+        "fr": "Engager, mesurer, former, innover et créer de nouveaux relais de croissance.",
+        "en": "Engaging, measuring, training, innovating and creating new growth drivers."
+      },
+      "metiers": [
+        {
+          "n": "3.1",
+          "icon": "fa-solid fa-trophy",
+          "name": {
+            "fr": "Incentive et fidélisation",
+            "en": "Incentives & loyalty"
+          },
+          "services": [
+            {
+              "fr": "Programmes d’incentive commerciale",
+              "en": "Sales incentive programmes",
+              "flag": "statuts"
+            },
+            {
+              "fr": "Voyages de stimulation",
+              "en": "Incentive trips",
+              "flag": "autorisation"
+            },
+            {
+              "fr": "Programmes de fidélité clients",
+              "en": "Customer loyalty programmes",
+              "flag": "statuts"
+            },
+            {
+              "fr": "Reconnaissance des salariés",
+              "en": "Employee recognition",
+              "flag": "statuts"
+            },
+            {
+              "fr": "Animation des réseaux de distribution",
+              "en": "Distribution network engagement"
+            },
+            {
+              "fr": "Gamification",
+              "en": "Gamification"
+            },
+            {
+              "fr": "Plateforme de récompenses",
+              "en": "Rewards platform"
+            },
+            {
+              "fr": "Anniversaires d’ancienneté",
+              "en": "Long-service celebrations",
+              "flag": "statuts"
+            },
+            {
+              "fr": "Événements concessionnaires",
+              "en": "Dealer events"
+            }
+          ]
+        },
+        {
+          "n": "3.2",
+          "icon": "fa-solid fa-handshake",
+          "name": {
+            "fr": "Sponsoring et partenariats",
+            "en": "Sponsorship & partnerships"
+          },
+          "services": [
+            {
+              "fr": "Stratégie de sponsoring",
+              "en": "Sponsorship strategy"
+            },
+            {
+              "fr": "Activation de sponsoring",
+              "en": "Sponsorship activation"
+            },
+            {
+              "fr": "Recherche de sponsors",
+              "en": "Sponsor sourcing"
+            },
+            {
+              "fr": "Gestion des partenaires",
+              "en": "Partner management"
+            },
+            {
+              "fr": "Mécénat et projets solidaires",
+              "en": "Patronage & social impact projects"
+            },
+            {
+              "fr": "Partenariats et co-branding",
+              "en": "Partnerships & co-branding"
+            }
+          ]
+        },
+        {
+          "n": "3.3",
+          "icon": "fa-solid fa-chart-line",
+          "name": {
+            "fr": "Études, data et mesure du ROI",
+            "en": "Research, data & ROI measurement"
+          },
+          "services": [
+            {
+              "fr": "Études de marché",
+              "en": "Market research"
+            },
+            {
+              "fr": "Veille concurrentielle et tendances",
+              "en": "Competitive & trend monitoring"
+            },
+            {
+              "fr": "Enquêtes de satisfaction",
+              "en": "Satisfaction surveys"
+            },
+            {
+              "fr": "Mesure du ROI des campagnes et événements",
+              "en": "Campaign & event ROI measurement"
+            },
+            {
+              "fr": "Tableaux de bord et analytics",
+              "en": "Dashboards & analytics"
+            },
+            {
+              "fr": "Capture de leads et data participants",
+              "en": "Lead capture & attendee data"
+            },
+            {
+              "fr": "Analytics de la voix du client",
+              "en": "Voice-of-customer analytics"
+            },
+            {
+              "fr": "Insights jeunesse (Gen Z)",
+              "en": "Youth insights (Gen Z)"
+            }
+          ]
+        },
+        {
+          "n": "3.4",
+          "icon": "fa-solid fa-graduation-cap",
+          "name": {
+            "fr": "Formation et accompagnement",
+            "en": "Training & coaching"
+          },
+          "services": [
+            {
+              "fr": "Formations communication, marketing et digital",
+              "en": "Communication, marketing & digital training"
+            },
+            {
+              "fr": "Formations événementiel",
+              "en": "Event management training"
+            },
+            {
+              "fr": "Formations restauration et entrepreneuriat",
+              "en": "Hospitality & entrepreneurship training"
+            },
+            {
+              "fr": "Workshops, bootcamps, masterclasses",
+              "en": "Workshops, bootcamps, masterclasses"
+            },
+            {
+              "fr": "Formations certifiantes",
+              "en": "Certified training",
+              "flag": "autorisation"
+            },
+            {
+              "fr": "Accompagnement de startups",
+              "en": "Startup support"
+            }
+          ]
+        },
+        {
+          "n": "3.5",
+          "icon": "fa-solid fa-flask",
+          "name": {
+            "fr": "R&D et innovation",
+            "en": "R&D & innovation"
+          },
+          "services": [
+            {
+              "fr": "Prototypage et tests de concepts",
+              "en": "Prototyping & concept testing"
+            },
+            {
+              "fr": "R&D food et packaging",
+              "en": "Food & packaging R&D"
+            },
+            {
+              "fr": "Éco-conception et énergies renouvelables",
+              "en": "Eco-design & renewable energy"
+            },
+            {
+              "fr": "Veille innovation et nouveaux formats",
+              "en": "Innovation scouting & new formats"
+            }
+          ]
+        },
+        {
+          "n": "3.6",
+          "icon": "fa-solid fa-cart-shopping",
+          "name": {
+            "fr": "E-commerce",
+            "en": "E-commerce"
+          },
+          "services": [
+            {
+              "fr": "Boutiques en ligne",
+              "en": "Online stores"
+            },
+            {
+              "fr": "Gestion de marketplaces",
+              "en": "Marketplace management"
+            },
+            {
+              "fr": "Dropshipping",
+              "en": "Dropshipping"
+            },
+            {
+              "fr": "Vente et location d’équipements",
+              "en": "Equipment sales & rental"
+            }
+          ]
+        },
+        {
+          "n": "3.7",
+          "icon": "fa-solid fa-shop",
+          "name": {
+            "fr": "Franchise et formats propriétaires",
+            "en": "Franchise & proprietary formats"
+          },
+          "services": [
+            {
+              "fr": "Concepts clés en main",
+              "en": "Turnkey concepts"
+            },
+            {
+              "fr": "Développement de franchises",
+              "en": "Franchise development"
+            },
+            {
+              "fr": "Accompagnement des franchisés",
+              "en": "Franchisee support"
+            },
+            {
+              "fr": "Licences de marque",
+              "en": "Brand licensing"
+            },
+            {
+              "fr": "Festivals, salons et trophées Dazzlea",
+              "en": "Dazzlea festivals, fairs & awards"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "retail",
+      "n": "04",
+      "icon": "fa-solid fa-bag-shopping",
+      "name": {
+        "fr": "Marketing & Retail",
+        "en": "Marketing & Retail"
+      },
+      "tagline": {
+        "fr": "Faire vendre la marque sur le terrain : trade, point de vente, activation, objets.",
+        "en": "Selling the brand in the field: trade, point of sale, activation, merchandise."
+      },
+      "metiers": [
+        {
+          "n": "4.1",
+          "icon": "fa-solid fa-chart-pie",
+          "name": {
+            "fr": "Marketing 360° et trade marketing",
+            "en": "360° & trade marketing"
+          },
+          "services": [
+            {
+              "fr": "Stratégie marketing 360°",
+              "en": "360° marketing strategy"
+            },
+            {
+              "fr": "Plan marketing et go-to-market",
+              "en": "Marketing plan & go-to-market"
+            },
+            {
+              "fr": "Plans trade marketing par enseigne et circuit",
+              "en": "Trade marketing plans by retailer & channel"
+            },
+            {
+              "fr": "Promotions consommateurs : jeux, concours, offres",
+              "en": "Consumer promotions: games, contests, offers"
+            },
+            {
+              "fr": "Promotions réseau : challenges distributeurs",
+              "en": "Trade promotions: distributor challenges"
+            },
+            {
+              "fr": "Marketing shopper",
+              "en": "Shopper marketing"
+            },
+            {
+              "fr": "Lancements en GMS et circuit traditionnel",
+              "en": "Launches in modern & traditional trade"
+            },
+            {
+              "fr": "Suivi des performances promotionnelles",
+              "en": "Promotion performance tracking"
+            }
+          ]
+        },
+        {
+          "n": "4.2",
+          "icon": "fa-solid fa-store",
+          "name": {
+            "fr": "Retail experience et POSM / PLV",
+            "en": "Retail experience & POSM"
+          },
+          "services": [
+            {
+              "fr": "Conception d’expérience retail",
+              "en": "Retail experience design"
+            },
+            {
+              "fr": "Concept magasin et shop-in-shop",
+              "en": "Store concepts & shop-in-shops"
+            },
+            {
+              "fr": "POSM et PLV : présentoirs, totems, stop-rayons",
+              "en": "POSM: displays, totems, shelf talkers"
+            },
+            {
+              "fr": "Habillage de vitrines",
+              "en": "Window dressing"
+            },
+            {
+              "fr": "Corners, kiosques et displays",
+              "en": "Corners, kiosks & displays"
+            },
+            {
+              "fr": "Merchandising visuel",
+              "en": "Visual merchandising"
+            },
+            {
+              "fr": "Merchandisers terrain et mise en rayon",
+              "en": "Field merchandisers & shelf stocking",
+              "flag": "autorisation"
+            },
+            {
+              "fr": "Audits et relevés en points de vente",
+              "en": "Point-of-sale audits & checks"
+            },
+            {
+              "fr": "Pose et maintenance d’installations retail",
+              "en": "Retail installation & maintenance"
+            }
+          ]
+        },
+        {
+          "n": "4.3",
+          "icon": "fa-solid fa-bolt",
+          "name": {
+            "fr": "Brand activation et animation commerciale",
+            "en": "Brand activation & in-store promotion"
+          },
+          "services": [
+            {
+              "fr": "Brand activation",
+              "en": "Brand activation"
+            },
+            {
+              "fr": "Animation commerciale en point de vente",
+              "en": "In-store promotion"
+            },
+            {
+              "fr": "Événements en magasin",
+              "en": "In-store events"
+            },
+            {
+              "fr": "Sampling et dégustations",
+              "en": "Sampling & tastings"
+            },
+            {
+              "fr": "Street marketing et guérilla",
+              "en": "Street & guerrilla marketing"
+            },
+            {
+              "fr": "Caravanes et roadshows commerciaux",
+              "en": "Brand caravans & sales roadshows"
+            },
+            {
+              "fr": "Animateurs, promoteurs et hôtesses de vente",
+              "en": "Brand ambassadors, promoters & sales hostesses",
+              "flag": "autorisation"
+            },
+            {
+              "fr": "Activations digitales et jeux connectés",
+              "en": "Digital activations & connected games"
+            },
+            {
+              "fr": "Live campaigns",
+              "en": "Live campaigns"
+            }
+          ]
+        },
+        {
+          "n": "4.4",
+          "icon": "fa-solid fa-gift",
+          "name": {
+            "fr": "Merchandising, goodies et personnalisation",
+            "en": "Merchandise, goodies & personalisation"
+          },
+          "services": [
+            {
+              "fr": "Goodies et objets publicitaires",
+              "en": "Goodies & promotional items"
+            },
+            {
+              "fr": "Cadeaux d’affaires et coffrets",
+              "en": "Corporate gifts & gift boxes"
+            },
+            {
+              "fr": "Textile personnalisé",
+              "en": "Custom apparel"
+            },
+            {
+              "fr": "Kits de bienvenue et welcome packs",
+              "en": "Welcome kits & packs"
+            },
+            {
+              "fr": "Personnalisation sur place : gravure, broderie, impression",
+              "en": "On-site personalisation: engraving, embroidery, printing"
+            },
+            {
+              "fr": "Produits dérivés de marque et d’événement",
+              "en": "Brand & event merchandise"
+            },
+            {
+              "fr": "Packaging cadeau",
+              "en": "Gift packaging"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

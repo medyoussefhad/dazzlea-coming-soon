@@ -745,4 +745,158 @@
     }
   }
 
+
+  /* ── Services: 360° offer explorer (4 poles · métiers · services) ── */
+  const offerBox = document.querySelector('.offer-inner');
+  if (offerBox) {
+    const tabs = [...offerBox.querySelectorAll('.offer-tab')];
+    const panels = [...offerBox.querySelectorAll('.offer-panel')];
+    const results = offerBox.querySelector('.offer-results');
+    const search = offerBox.querySelector('.offer-search input');
+    const fr = isFrPage();
+    const show = (key, focus) => {
+      tabs.forEach((t) => { const on = t.dataset.pole === key; t.classList.toggle('active', on); t.setAttribute('aria-selected', on ? 'true' : 'false'); });
+      panels.forEach((p) => { p.hidden = p.dataset.pole !== key; if (!p.hidden) p.classList.remove('is-in'), void p.offsetWidth, p.classList.add('is-in'); });
+      if (focus) document.getElementById('offre').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    };
+    tabs.forEach((t) => t.addEventListener('click', () => show(t.dataset.pole)));
+    // one métier open at a time inside a panel
+    panels.forEach((p) => p.querySelectorAll('details').forEach((d) => d.addEventListener('toggle', () => {
+      if (d.open) p.querySelectorAll('details[open]').forEach((o) => { if (o !== d) o.open = false; });
+    })));
+    // deep links: #offre-retail, #offre-events …
+    const fromHash = () => { const m = location.hash.match(/^#offre-([a-z]+)$/); if (m && tabs.some((t) => t.dataset.pole === m[1])) show(m[1], true); };
+    window.addEventListener('hashchange', fromHash); fromHash();
+
+    // instant search across every service
+    const norm = (s) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+    const index = [];
+    panels.forEach((p) => {
+      const pole = offerBox.querySelector(`.offer-tab[data-pole="${p.dataset.pole}"] .offer-tab-name`).textContent.trim();
+      p.querySelectorAll('.offer-metier').forEach((d) => {
+        const metier = d.querySelector('.offer-m-name').textContent.trim();
+        d.querySelectorAll('li').forEach((li) => index.push({ text: li.textContent.trim(), n: norm(li.textContent), metier, pole, key: p.dataset.pole, d }));
+      });
+    });
+    const el = (tag, cls, txt) => { const n = document.createElement(tag); if (cls) n.className = cls; if (txt != null) n.textContent = txt; return n; };
+    let timer;
+    search.addEventListener('input', () => {
+      clearTimeout(timer);
+      timer = setTimeout(() => {
+        const q = norm(search.value.trim());
+        if (q.length < 2) { results.hidden = true; results.replaceChildren(); return; }
+        const words = q.split(/\s+/);
+        const hits = index.filter((x) => words.every((w) => x.n.includes(w) || norm(x.metier).includes(w))).slice(0, 24);
+        results.hidden = false;
+        if (!hits.length) {
+          results.replaceChildren(el('p', 'offer-empty', fr ? 'Aucun service trouvé — demandez-nous, nous avons sûrement la solution.' : 'No service found — ask us, we probably have the answer.'));
+          return;
+        }
+        const list = el('div', 'offer-hits');
+        hits.forEach((h) => {
+          const b = el('button', 'offer-hit'); b.type = 'button';
+          b.append(el('span', 'offer-hit-name', h.text), el('span', 'offer-hit-path', `${h.pole} › ${h.metier}`));
+          b.addEventListener('click', () => {
+            show(h.key);
+            h.d.open = true;
+            const li = [...h.d.querySelectorAll('li')].find((x) => x.textContent.trim() === h.text);
+            if (li) { li.classList.add('is-hit'); setTimeout(() => li.classList.remove('is-hit'), 2400); }
+            h.d.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          });
+          list.append(b);
+        });
+        results.replaceChildren(el('p', 'offer-hits-count', fr ? `${hits.length} service${hits.length > 1 ? 's' : ''} trouvé${hits.length > 1 ? 's' : ''}` : `${hits.length} service${hits.length > 1 ? 's' : ''} found`), list);
+      }, 120);
+    });
+  }
+
+
+  /* ── Case studies: story chapters, reel, slides, films, lightbox ── */
+  // story: the chapter whose photo is in view becomes the active one
+  document.querySelectorAll('.story').forEach((story) => {
+    const steps = [...story.querySelectorAll('.story-step')];
+    const frames = [...story.querySelectorAll('.story-frame')];
+    const bar = story.querySelector('.story-progress span');
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (!e.isIntersecting) return;
+        const k = Number(e.target.dataset.step);
+        steps.forEach((s, i) => s.classList.toggle('is-active', i === k));
+        frames.forEach((f, i) => f.classList.toggle('is-active', i === k));
+        if (bar) bar.style.transform = `scaleY(${(k + 1) / frames.length})`;
+      });
+    }, { rootMargin: '-45% 0px -45% 0px' });
+    frames.forEach((f) => io.observe(f));
+  });
+
+  // videos that play only while visible (reel)
+  const vio = new IntersectionObserver((entries) => entries.forEach((e) => {
+    const v = e.target; if (e.isIntersecting) { const p = v.play(); if (p && p.catch) p.catch(() => {}); } else v.pause();
+  }), { threshold: 0.35 });
+  document.querySelectorAll('video[data-autoplay-visible]').forEach((v) => vio.observe(v));
+  document.querySelectorAll('.phone').forEach((ph) => {
+    const v = ph.querySelector('video'); const b = ph.querySelector('.phone-sound'); if (!v || !b) return;
+    b.addEventListener('click', () => {
+      v.muted = !v.muted; if (!v.muted) { v.currentTime = 0; v.play().catch(() => {}); }
+      b.querySelector('i').className = v.muted ? 'fa-solid fa-volume-xmark' : 'fa-solid fa-volume-high';
+    });
+  });
+
+  // slides carousel arrows
+  document.querySelectorAll('.slides-band').forEach((band) => {
+    const track = band.querySelector('.slides-track');
+    const step = () => (track.querySelector('img')?.getBoundingClientRect().width || 300) + 16;
+    band.querySelector('.slides-prev')?.addEventListener('click', () => track.scrollBy({ left: -step(), behavior: 'smooth' }));
+    band.querySelector('.slides-next')?.addEventListener('click', () => track.scrollBy({ left: step(), behavior: 'smooth' }));
+  });
+
+  // lightbox for photos ([data-lightbox] groups) and films ([data-film])
+  const lbItems = (group) => [...document.querySelectorAll(`img[data-lightbox="${group}"]`)];
+  let lb = null;
+  const closeLb = () => { if (!lb) return; lb.remove(); lb = null; document.documentElement.classList.remove('lb-open'); };
+  const openLb = (render) => {
+    closeLb();
+    lb = document.createElement('div'); lb.className = 'lightbox'; lb.setAttribute('role', 'dialog'); lb.setAttribute('aria-modal', 'true');
+    const close = document.createElement('button'); close.type = 'button'; close.className = 'lb-close'; close.setAttribute('aria-label', 'Close'); close.innerHTML = '<i class="fa-solid fa-xmark"></i>';
+    close.addEventListener('click', closeLb);
+    lb.addEventListener('click', (e) => { if (e.target === lb) closeLb(); });
+    lb.append(close); render(lb);
+    document.body.append(lb); document.documentElement.classList.add('lb-open');
+    close.focus();
+  };
+  document.addEventListener('click', (e) => {
+    const img = e.target.closest('img[data-lightbox]');
+    if (img) {
+      const group = lbItems(img.dataset.lightbox); let i = group.indexOf(img);
+      openLb((box) => {
+        const pic = document.createElement('img'); pic.className = 'lb-img'; pic.alt = img.alt;
+        const count = document.createElement('span'); count.className = 'lb-count';
+        const show = () => { pic.src = group[i].currentSrc || group[i].src; count.textContent = `${i + 1} / ${group.length}`; };
+        const nav = (d) => { i = (i + d + group.length) % group.length; show(); };
+        if (group.length > 1) {
+          [['lb-prev', 'fa-arrow-left', -1], ['lb-next', 'fa-arrow-right', 1]].forEach(([c, ic, d]) => {
+            const b = document.createElement('button'); b.type = 'button'; b.className = c; b.innerHTML = `<i class="fa-solid ${ic}"></i>`; b.addEventListener('click', () => nav(d)); box.append(b);
+          });
+          box._nav = nav;
+        }
+        box.append(pic, count); show();
+      });
+      return;
+    }
+    const film = e.target.closest('[data-film]');
+    if (film) {
+      openLb((box) => {
+        const v = document.createElement('video'); v.className = 'lb-video' + (film.dataset.vertical === '1' ? ' is-vertical' : '');
+        v.src = film.dataset.film; v.controls = true; v.autoplay = true; v.playsInline = true;
+        box.append(v);
+      });
+    }
+  });
+  document.addEventListener('keydown', (e) => {
+    if (!lb) return;
+    if (e.key === 'Escape') closeLb();
+    if (lb && lb._nav && e.key === 'ArrowRight') lb._nav(1);
+    if (lb && lb._nav && e.key === 'ArrowLeft') lb._nav(-1);
+  });
+
 })();
