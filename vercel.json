@@ -80,11 +80,6 @@
       "permanent": true
     },
     {
-      "source": "/blog-hub-casablanca",
-      "destination": "/insights",
-      "permanent": false
-    },
-    {
       "source": "/case-morocco-startup-awards",
       "destination": "/portfolio",
       "permanent": true
