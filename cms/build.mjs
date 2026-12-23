@@ -557,6 +557,22 @@ ${caseExtras(w)}
   </main>`;
 }
 
+function relatedHTML(a) {
+  const pool = insights.filter((x) => x !== a && slugOk(x.slug) && hasPage(x));
+  const rel = [...pool.filter((x) => x.category === a.category), ...pool.filter((x) => x.category !== a.category)].slice(0, 3);
+  if (!rel.length) return '';
+  return `
+    <section class="article-related">
+      ${T(L('À lire aussi', 'Keep reading'), 'h2', 'class="article-related-title"')}
+      <div class="article-related-grid">${rel.map((x) => `
+        <a href="blog-${x.slug}" class="article-card">
+          <div class="article-img-wrap"><img src="${esc(x.image)}" width="600" height="400" loading="lazy" alt="${esc(x.imageAlt || strip(pick(x.title, 'en')))}"></div>
+          <div class="article-content">${T(x.tag, 'span', 'class="article-tag"')}${T(x.title, 'p', 'class="article-title"')}</div>
+        </a>`).join('')}
+      </div>
+    </section>`;
+}
+
 function articleMain(a) {
   const blocks = (a.blocks || []).map((b) => {
     if (b.type === 'heading') return T(b.text, 'h2');
@@ -569,13 +585,16 @@ function articleMain(a) {
       </div>`;
     if (b.type === 'image') return `<figure class="article-figure">${media({ image: b.image }, '', strip(pick(b.caption, 'en')))}${pick(b.caption, 'en') ? T(b.caption, 'figcaption') : ''}</figure>`;
     if (b.type === 'html') return T(b.html, 'div', 'class="article-html"');
+    if (b.type === 'list') return `<ul class="article-list">${(b.items || []).map((it) => T(it.text || it, 'li')).join('')}</ul>`;
+    if (b.type === 'faq') return `<section class="article-faq">${T(L('Questions fréquentes', 'Frequently asked questions'), 'h2')}${(b.items || []).map((it) => `
+        <details class="faq-item">${T(it.q, 'summary')}${T(it.a, 'p')}</details>`).join('')}</section>`;
     return T(b.text, 'p');
   }).join('\n\n      ');
   const cta = a.cta && (pick(a.cta.title, 'en')) ? `
       <div class="article-cta">
         ${T(a.cta.title, 'h3')}
         ${pick(a.cta.text, 'en') ? T(a.cta.text, 'p') : ''}
-        ${T(pick(a.cta.button, 'en') ? a.cta.button : L('Parler à un expert', 'Talk to an expert'), 'a', 'href="contact" class="btn btn-hero"')}
+        ${T(pick(a.cta.button, 'en') ? a.cta.button : L('Parler à un expert', 'Talk to an expert'), 'a', `href="${esc(a.cta.href || 'contact')}" class="btn btn-hero"`)}
       </div>` : '';
   return `<main class="article-page">
 
@@ -597,7 +616,7 @@ function articleMain(a) {
       ${blocks}
 ${cta}
     </div>
-
+${relatedHTML(a)}
   </main>`;
 }
 
@@ -628,7 +647,7 @@ function seoFor(page, lang) {
     const d = pick(w.seo?.description, lang) || strip(pick(w.hero?.subtitle, lang));
     return {
       title: lang === 'fr' ? `${w.name} — Étude de cas | Dazzlea` : `${w.name} — Case Study | Dazzlea`,
-      description: d, image: (w.hero?.image || '').replace(/w=\d+/, 'w=1200') || OG_DEFAULT, type: 'article',
+      description: d, image: ((u) => (u && u.startsWith('/') ? SITE + u : u))((w.hero?.image || '').replace(/w=\d+/, 'w=1200')) || OG_DEFAULT, type: 'article',
       crumbs: [[lang === 'fr' ? 'Accueil' : 'Home', 'index'], [lang === 'fr' ? 'Réalisations' : 'Work', 'portfolio'], [w.name, page.name]],
     };
   }
@@ -637,7 +656,7 @@ function seoFor(page, lang) {
     return {
       title: `${strip(pick(a.title, lang))} | Dazzlea`,
       description: pick(a.seo?.description, lang) || strip(pick(a.excerpt, lang)),
-      image: (a.heroImage || a.image || '').replace(/w=\d+/, 'w=1200') || OG_DEFAULT, type: 'article',
+      image: ((u) => (u && u.startsWith('/') ? SITE + u : u))((a.heroImage || a.image || '').replace(/w=\d+/, 'w=1200')) || OG_DEFAULT, type: 'article',
       crumbs: [[lang === 'fr' ? 'Accueil' : 'Home', 'index'], ['Insights', 'insights'], [strip(pick(a.title, lang)), page.name]],
     };
   }
@@ -654,7 +673,7 @@ function jsonLd(page, lang, s) {
     address: { '@type': 'PostalAddress', streetAddress: strip(C.address.fr).replace(/,?\s*Casablanca.*$/i, ''), addressLocality: 'Casablanca', addressRegion: 'Casablanca-Settat', addressCountry: 'MA' },
     areaServed: [{ '@type': 'Country', name: 'Morocco' }, { '@type': 'Place', name: 'Middle East and North Africa (MENA)' }, { '@type': 'Place', name: 'Africa' }],
     openingHoursSpecification: [{ '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '09:00', closes: '18:00' }],
-    knowsAbout: ['Event management', 'Experiential marketing', 'Brand activation', 'Scenography', 'Communication', 'Digital marketing', 'Public relations'],
+    knowsAbout: ['Gen Z marketing', 'Youth marketing', 'Campus activation', 'Influencer marketing', 'Event management', 'Experiential marketing', 'Brand activation', 'Scenography', 'Communication', 'Digital marketing', 'Public relations'],
     sameAs: [C.instagram, C.linkedin].filter(Boolean),
     contactPoint: [{ '@type': 'ContactPoint', telephone: C.phone, email: C.email, contactType: 'sales', availableLanguage: ['French', 'English', 'Arabic'] }],
   };
@@ -668,10 +687,23 @@ function jsonLd(page, lang, s) {
     blocks.push({
       '@type': 'BlogPosting', headline: strip(pick(a.title, lang)).slice(0, 110), description: s.description, image: [s.image],
       datePublished: a.date, dateModified: a.updated || a.date, inLanguage: lang === 'fr' ? 'fr' : 'en',
-      mainEntityOfPage: urlFor(page.name, lang),
+      mainEntityOfPage: urlFor(page.name, lang), articleSection: strip(pick(a.tag, lang)),
+      ...(a.keywords ? { keywords: pick(a.keywords, lang) } : {}),
+      wordCount: (a.blocks || []).map((b) => strip(pick(b.text, lang)) + ' ' + (b.items || []).map((it) => strip(pick(it.text || it, lang) || pick(it.q, lang) + ' ' + pick(it.a, lang) + ' ' + pick(it.text, lang))).join(' ')).join(' ').split(/\s+/).filter(Boolean).length,
       author: { '@type': 'Organization', name: 'Dazzlea', url: `${SITE}/` },
       publisher: { '@type': 'Organization', name: 'Dazzlea', logo: { '@type': 'ImageObject', url: `${SITE}/android-chrome-512x512.png` } },
     });
+  }
+  if (page.kind === 'article') {
+    const faq = (page.item.blocks || []).find((b) => b.type === 'faq');
+    if (faq) blocks.push({ '@type': 'FAQPage', mainEntity: faq.items.map((it) => ({ '@type': 'Question', name: strip(pick(it.q, lang)), acceptedAnswer: { '@type': 'Answer', text: strip(pick(it.a, lang)) } })) });
+  }
+  if (page.name === 'insights') {
+    blocks.push({ '@type': 'Blog', '@id': urlFor('insights', lang) + '#blog', name: 'Dazzlea News & Insights', url: urlFor('insights', lang), inLanguage: lang === 'fr' ? 'fr' : 'en', publisher: { '@id': `${SITE}/#organization` },
+      blogPost: insights.filter((x) => slugOk(x.slug) && hasPage(x)).map((x) => ({ '@type': 'BlogPosting', headline: strip(pick(x.title, lang)).slice(0, 110), url: urlFor('blog-' + x.slug, lang), datePublished: x.date, image: /^https?:/.test(x.image) ? x.image : SITE + x.image })) });
+  }
+  if (page.name === 'gen-z-lab') {
+    blocks.push({ '@type': 'Service', name: 'Dazzlea Gen Z Lab', serviceType: 'Gen Z marketing, events and brand activation', provider: { '@id': `${SITE}/#organization` }, areaServed: ['Morocco', 'Africa'], url: urlFor('gen-z-lab', lang), description: s.description });
   }
   if (s.crumbs) {
     blocks.push({ '@type': 'BreadcrumbList', itemListElement: s.crumbs.map(([n, p], i) => ({ '@type': 'ListItem', position: i + 1, name: n, item: urlFor(p, lang) })) });
@@ -756,6 +788,23 @@ function render(page, lang) {
   root.querySelectorAll('[data-cms="offer"]').forEach((n) => n.set_content(offerHTML()));
   root.querySelectorAll('[data-ph-' + lang + ']').forEach((n) => n.setAttribute('placeholder', n.getAttribute('data-ph-' + lang)));
   root.querySelectorAll('[data-gate]').forEach((n, i) => n.insertAdjacentHTML('beforeend', gateHTML(`${page.name}-${i}`)));
+  // Gen Z Lab: global nav, mobile nav and footer links
+  root.querySelectorAll('ul.nav-links').forEach((ul) => {
+    if (ul.querySelector('a[href="gen-z-lab"]')) return;
+    const ins = ul.querySelector('a.nav-item[href="insights"]')?.parentNode;
+    if (ins) ins.insertAdjacentHTML('beforebegin', '<li><a href="gen-z-lab" class="nav-item nav-genz" data-fr="Gen Z Lab" data-en="Gen Z Lab">Gen Z Lab</a></li>');
+  });
+  root.querySelectorAll('ul.mobile-nav-links').forEach((ul) => {
+    if (ul.querySelector('a[href="gen-z-lab"]')) return;
+    const ins = ul.querySelector('a[href="insights"]')?.parentNode;
+    if (!ins) return;
+    ins.insertAdjacentHTML('beforebegin', '<li><a href="gen-z-lab" class="mobile-nav-item nav-genz"><span class="mn-n">00</span><span data-fr="Gen Z Lab" data-en="Gen Z Lab">Gen Z Lab</span></a></li>');
+    ul.childNodes.filter((c) => c.tagName === 'LI').forEach((li, i) => { li.setAttribute('style', '--i:' + i); const n = li.querySelector('.mn-n'); if (n) n.set_content(String(i + 1).padStart(2, '0')); });
+  });
+  root.querySelectorAll('.footer-col ul.footer-links').forEach((ul) => {
+    const ins = ul.querySelector('a[href="insights"]')?.parentNode;
+    if (ins && !ul.querySelector('a[href="gen-z-lab"]')) ins.insertAdjacentHTML('beforebegin', '<li><a href="gen-z-lab" data-fr="Dazzlea Gen Z Lab" data-en="Dazzlea Gen Z Lab">Dazzlea Gen Z Lab</a></li>');
+  });
   root.querySelectorAll('ul.footer-contact-list').forEach((u) => u.set_content(footerContact()));
   root.querySelectorAll('.footer-about-col .social-icons, .mobile-nav-social').forEach((u) => u.set_content(socialIcons()));
   root.querySelectorAll('.mobile-nav-contact').forEach((u) => u.set_content(mobileContact()));
@@ -818,7 +867,7 @@ for (const page of pages) {
 
 // sitemap with hreflang alternates
 const today = new Date().toISOString().slice(0, 10);
-const prio = { index: '1.0', services: '0.9', portfolio: '0.9', contact: '0.8', about: '0.8', insights: '0.7' };
+const prio = { index: '1.0', services: '0.9', 'gen-z-lab': '0.9', portfolio: '0.9', contact: '0.8', about: '0.8', insights: '0.7' };
 const indexable = pages.filter((p) => p.name !== '404' && !(seo.pages[p.name] && seo.pages[p.name].noindex));
 const sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">'];
 for (const p of indexable) {

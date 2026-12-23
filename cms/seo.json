@@ -70,12 +70,12 @@
         "fr": "Insights"
       },
       "title": {
-        "en": "News & Insights — Events & Experience Marketing | Dazzlea",
-        "fr": "Actualités & Insights — Événementiel et Marketing Expérientiel | Dazzlea"
+        "en": "News & Insights — Gen Z Marketing, Events & Brand Activation in Morocco | Dazzlea",
+        "fr": "Actualités & Insights — Marketing Gen Z, Événementiel & Activation au Maroc | Dazzlea"
       },
       "description": {
-        "en": "Trends, guides and analysis on experience marketing, B2B events and brand strategy in Morocco and Africa, from the Dazzlea team.",
-        "fr": "Tendances, guides et analyses sur le marketing expérientiel, l'événementiel B2B et la stratégie de marque au Maroc et en Afrique, par l'équipe Dazzlea."
+        "en": "Guides and analysis on Gen Z marketing, events, brand activation and trade shows in Morocco and Africa: World Cup 2030, campus activations, corporate events, ROI — by Dazzlea.",
+        "fr": "Guides et analyses sur le marketing Gen Z, l’événementiel, l’activation de marque et les salons au Maroc et en Afrique : Mondial 2030, activations campus, séminaires, ROI — par Dazzlea."
       }
     },
     "contact": {
@@ -146,6 +146,20 @@
       "description": {
         "en": "Private client area: Dazzlea brochures and sales presentations.",
         "fr": "Espace client privé : brochures et présentations commerciales Dazzlea."
+      }
+    },
+    "gen-z-lab": {
+      "crumb": {
+        "en": "Gen Z Lab",
+        "fr": "Gen Z Lab"
+      },
+      "title": {
+        "en": "Dazzlea Gen Z Lab — Gen Z Marketing & Events Agency in Morocco",
+        "fr": "Dazzlea Gen Z Lab — Agence Marketing & Événementiel Gen Z au Maroc"
+      },
+      "description": {
+        "en": "Reach Gen Z in Morocco: TikTok-first content, creator campaigns, campus activations, filmable events, pop-ups and co-creation. Dazzlea adapts its 4 poles to Gen Z.",
+        "fr": "Touchez la Gen Z au Maroc : contenus TikTok, campagnes créateurs, activations campus, événements filmables, pop-ups et co-création. Dazzlea adapte ses 4 pôles à la Gen Z."
       }
     }
   }

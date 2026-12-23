@@ -1,7 +1,935 @@
 [
   {
-    "slug": "maroc-2030-economie-evenementielle",
+    "slug": "marketing-gen-z-maroc",
     "featured": true,
+    "category": "genz",
+    "tag": {
+      "fr": "Gen Z",
+      "en": "Gen Z"
+    },
+    "date": "2026-12-22",
+    "readMinutes": 7,
+    "title": {
+      "fr": "Marketing Gen Z au Maroc : 7 règles pour créer des expériences de marque qui marchent",
+      "en": "Gen Z marketing in Morocco: 7 rules for brand experiences that work"
+    },
+    "excerpt": {
+      "fr": "Authentique, filmable, participative : la Gen Z marocaine attend autre chose des marques. Les 7 règles que nous appliquons dans notre Gen Z Lab.",
+      "en": "Authentic, filmable, participative: Moroccan Gen Z expects something different from brands. The 7 rules we apply in our Gen Z Lab."
+    },
+    "image": "/assets/work/encg/encg-08.jpg",
+    "heroImage": "/assets/work/encg/encg-08.jpg",
+    "imageAlt": "Students celebrating at a graduation ceremony in Casablanca",
+    "keywords": {
+      "fr": "marketing Gen Z Maroc, génération Z, marketing expérientiel, activation de marque, TikTok, influence",
+      "en": "Gen Z marketing Morocco, Generation Z, experiential marketing, brand activation, TikTok, influencer marketing"
+    },
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": {
+          "fr": "Née entre 1997 et 2012, la Gen Z est la première génération à avoir grandi avec un smartphone en main. Au Maroc, pays jeune et ultra-connecté, elle devient la prochaine grande vague de consommateurs, de talents et de prescripteurs. Problème : les recettes publicitaires classiques glissent sur elle.",
+          "en": "Born between 1997 and 2012, Gen Z is the first generation to grow up with a smartphone in hand. In Morocco — a young, highly connected country — they are becoming the next big wave of consumers, talent and influencers. The problem: classic advertising recipes slide right off them."
+        }
+      },
+      {
+        "type": "paragraph",
+        "text": {
+          "fr": "Dans notre Gen Z Lab, nous concevons des expériences avec et pour cette génération. Voici les 7 règles qui guident chacun de nos projets.",
+          "en": "In our Gen Z Lab, we design experiences with and for this generation. Here are the 7 rules that guide every project."
+        }
+      },
+      {
+        "type": "heading",
+        "text": {
+          "fr": "1. Parler vrai plutôt que parfait",
+          "en": "1. Real beats perfect"
+        }
+      },
+      {
+        "type": "paragraph",
+        "text": {
+          "fr": "La Gen Z repère instantanément un discours trop lisse. Des vraies personnes, un ton direct, des coulisses montrées sans filtre : l’authenticité est la condition d’entrée, pas un bonus.",
+          "en": "Gen Z instantly spots a message that is too polished. Real people, a direct tone, behind-the-scenes shown without filters: authenticity is the entry ticket, not a bonus."
+        }
+      },
+      {
+        "type": "heading",
+        "text": {
+          "fr": "2. Penser « filmable » dès la conception",
+          "en": "2. Design for the camera from day one"
+        }
+      },
+      {
+        "type": "paragraph",
+        "text": {
+          "fr": "Chaque expérience doit offrir au moins un moment que l’on a envie de capturer : une installation, une lumière, une surprise. Si personne ne filme, l’événement n’existe que pour ceux qui étaient là.",
+          "en": "Every experience needs at least one moment people want to capture: an installation, a lighting cue, a surprise. If nobody films it, the event only exists for the people in the room."
+        }
+      },
+      {
+        "type": "heading",
+        "text": {
+          "fr": "3. Impliquer au lieu de diffuser",
+          "en": "3. Involve instead of broadcast"
+        }
+      },
+      {
+        "type": "paragraph",
+        "text": {
+          "fr": "Voter pour un design, customiser un produit, choisir la playlist, proposer un nom : la co-création transforme le public en ambassadeurs, car on défend ce qu’on a contribué à créer.",
+          "en": "Voting on a design, customising a product, choosing the playlist, suggesting a name: co-creation turns the audience into ambassadors, because people defend what they helped create."
+        }
+      },
+      {
+        "type": "heading",
+        "text": {
+          "fr": "4. Mixer terrain et digital",
+          "en": "4. Blend field and digital"
+        }
+      },
+      {
+        "type": "paragraph",
+        "text": {
+          "fr": "Pour la Gen Z, il n’y a pas de frontière entre le physique et le digital. QR codes, filtres AR, jeux, live et contenus publiés le jour même prolongent l’expérience bien au-delà du lieu.",
+          "en": "For Gen Z there is no line between physical and digital. QR codes, AR filters, games, live streams and same-day content extend the experience far beyond the venue."
+        }
+      },
+      {
+        "type": "heading",
+        "text": {
+          "fr": "5. Passer par les créateurs qu’ils écoutent",
+          "en": "5. Go through the creators they listen to"
+        }
+      },
+      {
+        "type": "paragraph",
+        "text": {
+          "fr": "Cette génération suit des personnes et des communautés plus que des marques. Des micro-créateurs crédibles dans leur niche valent souvent mieux qu’une seule grosse célébrité.",
+          "en": "This generation follows people and communities more than brands. Micro-creators who are credible in their niche are often worth more than one big celebrity."
+        }
+      },
+      {
+        "type": "heading",
+        "text": {
+          "fr": "6. Prouver son impact",
+          "en": "6. Prove your impact"
+        }
+      },
+      {
+        "type": "paragraph",
+        "text": {
+          "fr": "Inclusion, environnement, emploi des jeunes : la Gen Z attend des actes concrets et vérifiables. Mieux vaut un engagement modeste et réel qu’un slogan ambitieux et creux.",
+          "en": "Inclusion, environment, youth employment: Gen Z expects concrete, verifiable action. A modest, real commitment beats an ambitious, empty slogan."
+        }
+      },
+      {
+        "type": "heading",
+        "text": {
+          "fr": "7. Aller vite et mesurer",
+          "en": "7. Move fast and measure"
+        }
+      },
+      {
+        "type": "paragraph",
+        "text": {
+          "fr": "Les tendances changent en quelques semaines. Il faut tester petit, publier vite, écouter les commentaires et ajuster. Partages, temps de visionnage, inscriptions et sentiment disent ce qui fonctionne vraiment.",
+          "en": "Trends change within weeks. Test small, publish fast, read the comments and adjust. Shares, watch time, sign-ups and sentiment tell you what actually works."
+        }
+      },
+      {
+        "type": "quote",
+        "text": {
+          "fr": "« La Gen Z ne regarde pas la publicité : elle la filme, la commente ou la zappe. Notre travail est de créer ce qu’elle a envie de filmer. »",
+          "en": "“Gen Z doesn’t watch ads: it films them, comments on them or skips them. Our job is to create what they want to film.”"
+        }
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": {
+              "fr": "Qu’est-ce que la Gen Z ?",
+              "en": "What is Gen Z?"
+            },
+            "a": {
+              "fr": "La génération Z regroupe les personnes nées entre 1997 et 2012 environ. Elle a grandi avec Internet, les smartphones et les réseaux sociaux.",
+              "en": "Generation Z covers people born roughly between 1997 and 2012. They grew up with the internet, smartphones and social media."
+            }
+          },
+          {
+            "q": {
+              "fr": "Quels réseaux privilégier pour toucher la Gen Z au Maroc ?",
+              "en": "Which platforms reach Gen Z in Morocco?"
+            },
+            "a": {
+              "fr": "TikTok et Instagram (Reels, Stories) restent les terrains principaux, complétés par YouTube, Snapchat et les communautés de gaming selon la cible.",
+              "en": "TikTok and Instagram (Reels, Stories) remain the main playgrounds, completed by YouTube, Snapchat and gaming communities depending on the audience."
+            }
+          },
+          {
+            "q": {
+              "fr": "Que propose le Dazzlea Gen Z Lab ?",
+              "en": "What does the Dazzlea Gen Z Lab offer?"
+            },
+            "a": {
+              "fr": "Nous adaptons nos 4 pôles à la Gen Z : contenus vertical-first et campagnes créateurs, événements filmables et campus tours, panels et co-création, pop-ups, merch et retail phygital.",
+              "en": "We adapt our 4 poles to Gen Z: vertical-first content and creator campaigns, filmable events and campus tours, panels and co-creation, pop-ups, merch and phygital retail."
+            }
+          }
+        ]
+      }
+    ],
+    "cta": {
+      "title": {
+        "fr": "Vous voulez attirer la Gen Z ?",
+        "en": "Want to win Gen Z?"
+      },
+      "text": {
+        "fr": "Découvrez comment notre Gen Z Lab adapte tous nos services à cette génération.",
+        "en": "See how our Gen Z Lab adapts all our services to this generation."
+      },
+      "button": {
+        "fr": "Découvrir le Gen Z Lab",
+        "en": "Discover the Gen Z Lab"
+      },
+      "href": "gen-z-lab"
+    },
+    "seo": {
+      "description": {
+        "fr": "Marketing Gen Z au Maroc : 7 règles pour des expériences de marque authentiques, filmables et participatives. Le guide du Dazzlea Gen Z Lab.",
+        "en": "Gen Z marketing in Morocco: 7 rules for authentic, filmable and participative brand experiences. The Dazzlea Gen Z Lab guide."
+      }
+    }
+  },
+  {
+    "slug": "evenement-gen-z-filmable",
+    "featured": false,
+    "category": "genz",
+    "tag": {
+      "fr": "Gen Z",
+      "en": "Gen Z"
+    },
+    "date": "2026-12-18",
+    "readMinutes": 6,
+    "title": {
+      "fr": "Concevoir un événement que la Gen Z a envie de filmer",
+      "en": "How to design an event Gen Z wants to film"
+    },
+    "excerpt": {
+      "fr": "Photo moments, lumière, rythme, contenus du jour J : la méthode pour transformer chaque invité en média.",
+      "en": "Photo moments, lighting, pacing, same-day content: the method to turn every guest into a media outlet."
+    },
+    "image": "/assets/work/encg/encg-47.jpg",
+    "heroImage": "/assets/work/encg/encg-47.jpg",
+    "imageAlt": "Live percussion show on a campus stage",
+    "keywords": {
+      "fr": "événement Gen Z, scénographie instagrammable, photo booth, contenu UGC, événement étudiant Maroc",
+      "en": "Gen Z event, instagrammable scenography, photo moment, UGC content, student event Morocco"
+    },
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": {
+          "fr": "Pour un public Gen Z, la réussite d’un événement se mesure aussi à ce qu’il en reste en ligne. Chaque invité a une caméra en poche : bien pensé, l’événement devient des centaines de contenus authentiques.",
+          "en": "For a Gen Z audience, an event’s success is also measured by what remains online. Every guest carries a camera: designed well, the event turns into hundreds of authentic pieces of content."
+        }
+      },
+      {
+        "type": "heading",
+        "text": {
+          "fr": "Prévoir des « photo moments » à chaque étape",
+          "en": "Plan “photo moments” at every step"
+        }
+      },
+      {
+        "type": "paragraph",
+        "text": {
+          "fr": "Entrée, scène, espace détente, sortie : chaque zone doit offrir un décor qui donne envie de sortir son téléphone. Un mur graphique, une installation lumineuse, un mot-clé géant ou un élément local détourné fonctionnent mieux qu’un simple panneau logo.",
+          "en": "Entrance, stage, lounge, exit: each zone should offer a set that makes people reach for their phone. A graphic wall, a light installation, a giant keyword or a playful local reference works better than a plain logo board."
+        }
+      },
+      {
+        "type": "heading",
+        "text": {
+          "fr": "Travailler la lumière pour le smartphone",
+          "en": "Light for the smartphone"
+        }
+      },
+      {
+        "type": "paragraph",
+        "text": {
+          "fr": "Ce qui est beau à l’œil n’est pas toujours beau à l’écran. Une lumière frontale douce sur les zones photo, des faisceaux et couleurs franches sur scène, et pas de contre-jour sur les espaces où l’on se filme.",
+          "en": "What looks good to the eye doesn’t always look good on screen. Soft front light on photo areas, bold beams and colours on stage, and no backlight where people film themselves."
+        }
+      },
+      {
+        "type": "heading",
+        "text": {
+          "fr": "Rythmer l’expérience",
+          "en": "Pace the experience"
+        }
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "text": {
+              "fr": "Une ouverture forte dans les 10 premières minutes",
+              "en": "A strong opening within the first 10 minutes"
+            }
+          },
+          {
+            "text": {
+              "fr": "Des temps courts et variés plutôt que de longs discours",
+              "en": "Short, varied moments rather than long speeches"
+            }
+          },
+          {
+            "text": {
+              "fr": "Un « moment signature » surprise à mi-parcours",
+              "en": "A surprise “signature moment” halfway through"
+            }
+          },
+          {
+            "text": {
+              "fr": "Un final pensé pour être filmé (show, lumière, confettis, DJ)",
+              "en": "A finale designed to be filmed (show, lights, confetti, DJ)"
+            }
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": {
+          "fr": "Publier le jour même",
+          "en": "Publish the same day"
+        }
+      },
+      {
+        "type": "paragraph",
+        "text": {
+          "fr": "Une équipe de captation sur place monte des formats courts publiés pendant ou juste après l’événement. Les participants les repartagent tant que l’émotion est encore là — le lendemain, il est souvent trop tard.",
+          "en": "An on-site content team edits short formats published during or right after the event. Attendees reshare them while the emotion is still there — the next day is often too late."
+        }
+      },
+      {
+        "type": "heading",
+        "text": {
+          "fr": "Faciliter et récompenser le partage",
+          "en": "Make sharing easy and rewarding"
+        }
+      },
+      {
+        "type": "paragraph",
+        "text": {
+          "fr": "Un hashtag simple, un QR code vers un filtre ou une galerie, un concours du meilleur contenu : on donne aux invités une raison et un moyen de publier, puis on reposte les meilleurs.",
+          "en": "A simple hashtag, a QR code to a filter or gallery, a best-content contest: give guests a reason and a way to post, then repost the best ones."
+        }
+      },
+      {
+        "type": "quote",
+        "text": {
+          "fr": "« Un événement Gen Z réussi se vit deux fois : une fois sur place, une fois dans les stories. »",
+          "en": "“A successful Gen Z event is lived twice: once in the room, once in the stories.”"
+        }
+      }
+    ],
+    "cta": {
+      "title": {
+        "fr": "Un événement pour un public jeune ?",
+        "en": "Planning an event for a young audience?"
+      },
+      "text": {
+        "fr": "",
+        "en": ""
+      },
+      "button": {
+        "fr": "Briefer le Gen Z Lab",
+        "en": "Brief the Gen Z Lab"
+      },
+      "href": "contact?service=genz"
+    },
+    "seo": {
+      "description": {
+        "fr": "Événement Gen Z : photo moments, lumière, rythme et contenus du jour J pour un événement que les jeunes filment et partagent. Méthode Dazzlea.",
+        "en": "Gen Z events: photo moments, lighting, pacing and same-day content for an event young people film and share. The Dazzlea method."
+      }
+    }
+  },
+  {
+    "slug": "activation-campus-maroc",
+    "featured": false,
+    "category": "genz",
+    "tag": {
+      "fr": "Gen Z",
+      "en": "Gen Z"
+    },
+    "date": "2026-12-15",
+    "readMinutes": 6,
+    "title": {
+      "fr": "Activations campus au Maroc : comment toucher les étudiants sans les déranger",
+      "en": "Campus activations in Morocco: how to reach students without interrupting them"
+    },
+    "excerpt": {
+      "fr": "Job days, tournées campus, ambassadeurs, sampling : les formats qui fonctionnent auprès des étudiants marocains, et les erreurs à éviter.",
+      "en": "Job days, campus tours, ambassadors, sampling: the formats that work with Moroccan students, and the mistakes to avoid."
+    },
+    "image": "/assets/work/encg/encg-21.jpg",
+    "heroImage": "/assets/work/encg/encg-21.jpg",
+    "imageAlt": "Students arriving at a campus event",
+    "keywords": {
+      "fr": "activation campus Maroc, marketing étudiant, job day, ambassadeurs étudiants, marque employeur",
+      "en": "campus activation Morocco, student marketing, job day, student ambassadors, employer branding"
+    },
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": {
+          "fr": "Universités, écoles de commerce et d’ingénieurs concentrent une audience Gen Z qualifiée, curieuse et très connectée. Pour une marque qui veut se faire connaître, recruter ou lancer un produit, le campus est un terrain idéal — à condition d’apporter de la valeur plutôt que de la publicité.",
+          "en": "Universities, business and engineering schools gather a qualified, curious and highly connected Gen Z audience. For a brand that wants awareness, recruitment or a product launch, campus is an ideal playground — as long as you bring value rather than advertising."
+        }
+      },
+      {
+        "type": "paragraph",
+        "text": {
+          "fr": "Nous organisons depuis plusieurs années des événements pour des écoles, de la remise des diplômes aux Job Days. Voici ce que nous avons appris.",
+          "en": "For several years we have produced events for schools, from graduation ceremonies to Job Days. Here is what we have learned."
+        }
+      },
+      {
+        "type": "heading",
+        "text": {
+          "fr": "Les formats qui fonctionnent",
+          "en": "Formats that work"
+        }
+      },
+      {
+        "type": "cards",
+        "items": [
+          {
+            "title": {
+              "fr": "Job days & forums",
+              "en": "Job days & forums"
+            },
+            "text": {
+              "fr": "Rencontres recruteurs, ateliers CV, mini-conférences : idéal pour la marque employeur.",
+              "en": "Recruiter meetings, CV workshops, short talks: ideal for employer branding."
+            }
+          },
+          {
+            "title": {
+              "fr": "Tournées campus",
+              "en": "Campus tours"
+            },
+            "text": {
+              "fr": "Un dispositif mobile (stand, jeu, sampling) qui passe d’école en école.",
+              "en": "A mobile set-up (booth, game, sampling) touring school after school."
+            }
+          },
+          {
+            "title": {
+              "fr": "Ambassadeurs",
+              "en": "Ambassadors"
+            },
+            "text": {
+              "fr": "Des étudiants relais qui créent du contenu et animent leur communauté.",
+              "en": "Student ambassadors who create content and rally their community."
+            }
+          },
+          {
+            "title": {
+              "fr": "Soirées & temps forts",
+              "en": "Nights & big moments"
+            },
+            "text": {
+              "fr": "Galas, soirées, cérémonies : des moments à fort impact émotionnel.",
+              "en": "Galas, parties, ceremonies: moments with strong emotional impact."
+            }
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": {
+          "fr": "Apporter de la valeur avant tout",
+          "en": "Bring value first"
+        }
+      },
+      {
+        "type": "paragraph",
+        "text": {
+          "fr": "Un étudiant donne de son temps à une marque s’il en retire quelque chose : une compétence, une opportunité de stage, une expérience mémorable, un produit utile. Les meilleures activations répondent à un vrai besoin de la vie étudiante.",
+          "en": "Students give a brand their time if they get something out of it: a skill, an internship opportunity, a memorable experience, a useful product. The best activations answer a real need of student life."
+        }
+      },
+      {
+        "type": "heading",
+        "text": {
+          "fr": "Travailler avec l’école et les associations",
+          "en": "Work with the school and student clubs"
+        }
+      },
+      {
+        "type": "paragraph",
+        "text": {
+          "fr": "Les bureaux des étudiants et les clubs connaissent les codes, le calendrier et les lieux. Les impliquer tôt garantit l’autorisation, la participation et une communication relayée de l’intérieur.",
+          "en": "Student unions and clubs know the codes, the calendar and the venues. Involving them early secures permission, attendance and communication relayed from the inside."
+        }
+      },
+      {
+        "type": "heading",
+        "text": {
+          "fr": "Les erreurs à éviter",
+          "en": "Mistakes to avoid"
+        }
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "text": {
+              "fr": "Arriver en période d’examens",
+              "en": "Showing up during exam season"
+            }
+          },
+          {
+            "text": {
+              "fr": "Distribuer des goodies que personne ne garde",
+              "en": "Handing out goodies nobody keeps"
+            }
+          },
+          {
+            "text": {
+              "fr": "Un discours trop institutionnel",
+              "en": "An overly corporate tone"
+            }
+          },
+          {
+            "text": {
+              "fr": "Ne rien prévoir pour la suite (contenus, contacts, offre)",
+              "en": "Planning nothing for afterwards (content, contacts, offer)"
+            }
+          }
+        ]
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": {
+              "fr": "Quel est le meilleur moment pour une activation campus ?",
+              "en": "When is the best time for a campus activation?"
+            },
+            "a": {
+              "fr": "La rentrée (septembre-octobre) et le début du second semestre sont les plus favorables. Il faut éviter les périodes d’examens et les vacances.",
+              "en": "Back-to-school (September–October) and the start of the second semester work best. Avoid exam periods and holidays."
+            }
+          },
+          {
+            "q": {
+              "fr": "Comment mesurer une activation campus ?",
+              "en": "How do you measure a campus activation?"
+            },
+            "a": {
+              "fr": "Participation, contacts qualifiés collectés, candidatures reçues, contenus générés et engagement sur les réseaux sont les indicateurs les plus utiles.",
+              "en": "Attendance, qualified contacts collected, applications received, content generated and social engagement are the most useful indicators."
+            }
+          }
+        ]
+      }
+    ],
+    "cta": {
+      "title": {
+        "fr": "Un projet campus ou étudiant ?",
+        "en": "A campus or student project?"
+      },
+      "text": {
+        "fr": "",
+        "en": ""
+      },
+      "button": {
+        "fr": "Briefer le Gen Z Lab",
+        "en": "Brief the Gen Z Lab"
+      },
+      "href": "contact?service=genz"
+    },
+    "seo": {
+      "description": {
+        "fr": "Activation campus au Maroc : job days, tournées, ambassadeurs, sampling. Les formats qui touchent les étudiants et les erreurs à éviter, par Dazzlea.",
+        "en": "Campus activations in Morocco: job days, tours, ambassadors, sampling. Formats that reach students and mistakes to avoid, by Dazzlea."
+      }
+    }
+  },
+  {
+    "slug": "organiser-seminaire-entreprise-casablanca",
+    "featured": false,
+    "category": "events",
+    "tag": {
+      "fr": "Événementiel",
+      "en": "Events"
+    },
+    "date": "2026-12-10",
+    "readMinutes": 8,
+    "title": {
+      "fr": "Organiser un séminaire d’entreprise à Casablanca : la checklist complète",
+      "en": "Planning a corporate event in Casablanca: the complete checklist"
+    },
+    "excerpt": {
+      "fr": "Objectifs, budget, lieu, logistique, contenu, communication : les étapes pour un séminaire ou une convention réussis, sans mauvaise surprise.",
+      "en": "Goals, budget, venue, logistics, content, communication: the steps to a successful seminar or convention, with no bad surprises."
+    },
+    "image": "/assets/work/studio/studio-27.jpg",
+    "heroImage": "/assets/work/studio/studio-27.jpg",
+    "imageAlt": "Ballroom set for a corporate dinner",
+    "keywords": {
+      "fr": "séminaire entreprise Casablanca, organisation événement entreprise Maroc, convention, team building, agence événementielle Casablanca",
+      "en": "corporate event Casablanca, corporate seminar Morocco, convention, team building, event agency Casablanca"
+    },
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": {
+          "fr": "Séminaire de direction, convention commerciale, soirée annuelle ou lancement interne : un événement d’entreprise mobilise du temps, du budget et l’attention de vos équipes. Bien préparé, il aligne, motive et marque les esprits. Voici la checklist que nous utilisons.",
+          "en": "Leadership offsite, sales convention, annual party or internal launch: a corporate event takes time, budget and your teams’ attention. Well prepared, it aligns, motivates and leaves a mark. Here is the checklist we use."
+        }
+      },
+      {
+        "type": "heading",
+        "text": {
+          "fr": "1. Fixer l’objectif et le message",
+          "en": "1. Set the goal and the message"
+        }
+      },
+      {
+        "type": "paragraph",
+        "text": {
+          "fr": "Informer, fédérer, récompenser, former ? Un objectif clair guide tous les choix : format, durée, intervenants, ambiance. Il permet aussi de mesurer le succès à la fin.",
+          "en": "Inform, unite, reward, train? A clear goal drives every choice: format, length, speakers, mood. It also lets you measure success at the end."
+        }
+      },
+      {
+        "type": "heading",
+        "text": {
+          "fr": "2. Définir budget et calendrier",
+          "en": "2. Define budget and timeline"
+        }
+      },
+      {
+        "type": "paragraph",
+        "text": {
+          "fr": "Comptez idéalement 3 à 6 mois pour un événement de plusieurs centaines de personnes. Évitez les périodes chargées (grands salons, fêtes religieuses, vacances) qui tendent l’offre hôtelière et font monter les prix.",
+          "en": "Ideally allow 3 to 6 months for an event of several hundred people. Avoid busy periods (major trade shows, religious holidays, school breaks) that stretch hotel supply and push prices up."
+        }
+      },
+      {
+        "type": "heading",
+        "text": {
+          "fr": "3. Choisir le lieu",
+          "en": "3. Choose the venue"
+        }
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "text": {
+              "fr": "Accessibilité (aéroport, gare, parking) et capacité réelle en configuration",
+              "en": "Access (airport, train station, parking) and real capacity in your layout"
+            }
+          },
+          {
+            "text": {
+              "fr": "Hauteur sous plafond et accroches pour la scénographie",
+              "en": "Ceiling height and rigging points for the set"
+            }
+          },
+          {
+            "text": {
+              "fr": "Équipement technique, connexion et alimentation électrique",
+              "en": "Technical equipment, connectivity and power supply"
+            }
+          },
+          {
+            "text": {
+              "fr": "Traiteur intégré ou libre, et hébergement à proximité",
+              "en": "In-house or external catering, and nearby accommodation"
+            }
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": {
+          "fr": "4. Construire le contenu",
+          "en": "4. Build the content"
+        }
+      },
+      {
+        "type": "paragraph",
+        "text": {
+          "fr": "Alternez plénières courtes, ateliers, témoignages et temps informels. Un fil rouge visuel et narratif, une scénographie cohérente et des intervenants préparés font la différence entre un événement subi et un événement vécu.",
+          "en": "Alternate short plenaries, workshops, testimonials and informal time. A visual and narrative thread, a consistent set and well-prepared speakers make the difference between an event people endure and one they experience."
+        }
+      },
+      {
+        "type": "heading",
+        "text": {
+          "fr": "5. Verrouiller la logistique",
+          "en": "5. Lock down logistics"
+        }
+      },
+      {
+        "type": "paragraph",
+        "text": {
+          "fr": "Transferts, accueil, badges, hébergement, restauration, régimes alimentaires, autorisations, sécurité, plan B météo pour les espaces extérieurs : chaque détail doit avoir un responsable et une échéance.",
+          "en": "Transfers, welcome desk, badges, accommodation, catering, dietary needs, permits, security, weather plan B for outdoor spaces: every detail needs an owner and a deadline."
+        }
+      },
+      {
+        "type": "heading",
+        "text": {
+          "fr": "6. Communiquer avant, pendant, après",
+          "en": "6. Communicate before, during and after"
+        }
+      },
+      {
+        "type": "paragraph",
+        "text": {
+          "fr": "Invitation soignée, rappels, application ou page dédiée, captation photo et vidéo, puis un film récapitulatif partagé dans les jours qui suivent : la communication prolonge l’impact de l’événement.",
+          "en": "A polished invitation, reminders, a dedicated page or app, photo and video coverage, then a recap film shared within days: communication extends the event’s impact."
+        }
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": {
+              "fr": "Combien de temps à l’avance organiser un séminaire à Casablanca ?",
+              "en": "How far ahead should you plan a corporate event in Casablanca?"
+            },
+            "a": {
+              "fr": "Pour plusieurs centaines de participants, 3 à 6 mois sont recommandés. Un événement plus restreint peut se monter en 4 à 8 semaines.",
+              "en": "For several hundred attendees, 3 to 6 months is recommended. A smaller event can be set up in 4 to 8 weeks."
+            }
+          },
+          {
+            "q": {
+              "fr": "Pourquoi passer par une agence événementielle ?",
+              "en": "Why work with an event agency?"
+            },
+            "a": {
+              "fr": "Une agence centralise lieu, prestataires, scénographie, technique et logistique, négocie les tarifs et gère les imprévus le jour J, pour que vos équipes se concentrent sur le message.",
+              "en": "An agency brings venue, suppliers, scenography, AV and logistics under one roof, negotiates rates and handles the unexpected on the day, so your teams can focus on the message."
+            }
+          }
+        ]
+      }
+    ],
+    "cta": {
+      "title": {
+        "fr": "Vous préparez un événement d’entreprise ?",
+        "en": "Planning a corporate event?"
+      },
+      "text": {
+        "fr": "",
+        "en": ""
+      },
+      "button": {
+        "fr": "Parler à un expert",
+        "en": "Talk to an expert"
+      },
+      "href": "contact"
+    },
+    "seo": {
+      "description": {
+        "fr": "Organiser un séminaire ou une convention d’entreprise à Casablanca : objectifs, budget, lieu, logistique et communication. La checklist complète de Dazzlea.",
+        "en": "Planning a corporate seminar or convention in Casablanca: goals, budget, venue, logistics and communication. Dazzlea’s complete checklist."
+      }
+    }
+  },
+  {
+    "slug": "stand-salon-generer-leads",
+    "featured": false,
+    "category": "strategy",
+    "tag": {
+      "fr": "Stratégie",
+      "en": "Strategy"
+    },
+    "date": "2026-12-04",
+    "readMinutes": 6,
+    "title": {
+      "fr": "Salon professionnel : 8 clés pour un stand qui génère vraiment des leads",
+      "en": "Trade shows: 8 keys to a booth that actually generates leads"
+    },
+    "excerpt": {
+      "fr": "Un beau stand ne suffit pas. Objectifs, design, animation, équipe et suivi : comment transformer votre présence sur un salon en contacts qualifiés.",
+      "en": "A beautiful booth is not enough. Goals, design, activation, team and follow-up: how to turn your trade-show presence into qualified contacts."
+    },
+    "image": "/assets/work/studio/studio-29.jpg",
+    "heroImage": "/assets/work/studio/studio-29.jpg",
+    "imageAlt": "Exhibition stand at a trade show",
+    "keywords": {
+      "fr": "stand salon professionnel, conception stand Maroc, génération de leads, salon Casablanca, scénographie stand",
+      "en": "trade show booth, exhibition stand Morocco, lead generation, trade show Casablanca, booth design"
+    },
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": {
+          "fr": "Un salon représente un investissement important : surface, construction du stand, déplacement des équipes. Pourtant, beaucoup d’exposants repartent avec quelques cartes de visite et peu de suivi. Voici les 8 clés que nous appliquons pour qu’un stand rapporte.",
+          "en": "A trade show is a significant investment: floor space, booth build, team travel. Yet many exhibitors leave with a handful of business cards and little follow-up. Here are the 8 keys we apply so a booth pays off."
+        }
+      },
+      {
+        "type": "heading",
+        "text": {
+          "fr": "Avant le salon",
+          "en": "Before the show"
+        }
+      },
+      {
+        "type": "cards",
+        "items": [
+          {
+            "title": {
+              "fr": "1. Un objectif chiffré",
+              "en": "1. A numeric goal"
+            },
+            "text": {
+              "fr": "Nombre de rendez-vous, de leads qualifiés, de démos : on dimensionne tout à partir de là.",
+              "en": "Number of meetings, qualified leads, demos: everything is sized from there."
+            }
+          },
+          {
+            "title": {
+              "fr": "2. Des rendez-vous pris",
+              "en": "2. Meetings booked"
+            },
+            "text": {
+              "fr": "Invitez vos prospects et clients en amont : les meilleurs échanges se planifient.",
+              "en": "Invite prospects and clients ahead of time: the best conversations are scheduled."
+            }
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": {
+          "fr": "Sur le stand",
+          "en": "On the booth"
+        }
+      },
+      {
+        "type": "cards",
+        "items": [
+          {
+            "title": {
+              "fr": "3. Un message en 3 secondes",
+              "en": "3. A 3-second message"
+            },
+            "text": {
+              "fr": "Ce que vous faites et pour qui, lisible de loin, en hauteur.",
+              "en": "What you do and for whom, readable from afar, up high."
+            }
+          },
+          {
+            "title": {
+              "fr": "4. Un stand ouvert",
+              "en": "4. An open booth"
+            },
+            "text": {
+              "fr": "Pas de comptoir-barrière : des espaces qui invitent à entrer, une zone démo, un coin rendez-vous.",
+              "en": "No barrier counter: spaces that invite people in, a demo zone, a meeting corner."
+            }
+          },
+          {
+            "title": {
+              "fr": "5. Une animation utile",
+              "en": "5. A useful activation"
+            },
+            "text": {
+              "fr": "Démo, mini-conférence, jeu ou expérience immersive qui attire et qualifie à la fois.",
+              "en": "A demo, short talk, game or immersive experience that both attracts and qualifies."
+            }
+          },
+          {
+            "title": {
+              "fr": "6. Une équipe briefée",
+              "en": "6. A briefed team"
+            },
+            "text": {
+              "fr": "Questions de qualification, rôles définis, pas de téléphone en main sur le stand.",
+              "en": "Qualifying questions, clear roles, no phones in hand on the booth."
+            }
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": {
+          "fr": "Après le salon",
+          "en": "After the show"
+        }
+      },
+      {
+        "type": "cards",
+        "items": [
+          {
+            "title": {
+              "fr": "7. Une collecte digitale",
+              "en": "7. Digital capture"
+            },
+            "text": {
+              "fr": "Formulaire ou scan de badge avec notes : chaque contact arrive qualifié dans votre CRM.",
+              "en": "A form or badge scan with notes: every contact lands qualified in your CRM."
+            }
+          },
+          {
+            "title": {
+              "fr": "8. Un suivi sous 48 h",
+              "en": "8. Follow-up within 48 hours"
+            },
+            "text": {
+              "fr": "Un message personnalisé tant que la rencontre est fraîche, puis une relance planifiée.",
+              "en": "A personalised message while the meeting is fresh, then a scheduled follow-up."
+            }
+          }
+        ]
+      },
+      {
+        "type": "quote",
+        "text": {
+          "fr": "« Le salon ne s’arrête pas à la fermeture des portes : l’essentiel de la valeur se joue dans le suivi. »",
+          "en": "“The show doesn’t end when the doors close: most of the value is in the follow-up.”"
+        }
+      }
+    ],
+    "cta": {
+      "title": {
+        "fr": "Un salon à venir ?",
+        "en": "A trade show coming up?"
+      },
+      "text": {
+        "fr": "Nous concevons, fabriquons et animons votre stand.",
+        "en": "We design, build and run your booth."
+      },
+      "button": {
+        "fr": "Parler à un expert",
+        "en": "Talk to an expert"
+      },
+      "href": "contact"
+    },
+    "seo": {
+      "description": {
+        "fr": "Stand de salon professionnel : 8 clés pour générer des leads qualifiés — objectifs, design, animation, équipe et suivi. Conseils de Dazzlea, Casablanca.",
+        "en": "Trade show booth: 8 keys to generate qualified leads — goals, design, activation, team and follow-up. Advice from Dazzlea, Casablanca."
+      }
+    }
+  },
+  {
+    "slug": "maroc-2030-economie-evenementielle",
+    "featured": false,
     "category": "morocco",
     "tag": {
       "fr": "Maroc",
@@ -757,17 +1685,106 @@
       "en": "Geography, infrastructure, local expertise and media networks — the reasons that make Casablanca the essential gateway."
     },
     "date": "2026-06-03",
-    "readMinutes": 7,
+    "readMinutes": 6,
     "image": "/assets/work/xlence/xlence-49.jpg",
-    "imageAlt": "Hub Casablanca",
-    "heroImage": "",
-    "blocks": [],
-    "cta": null,
-    "seo": {
-      "description": {
+    "imageAlt": "Capital Tower, Casablanca",
+    "heroImage": "/assets/work/xlence/xlence-49.jpg",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": {
+          "fr": "Pour une marque internationale qui regarde vers l’Afrique, la question n’est plus « faut-il y aller ? » mais « par où entrer ? ». Casablanca s’impose de plus en plus comme la réponse.",
+          "en": "For an international brand looking at Africa, the question is no longer “should we go?” but “where do we enter?”. Casablanca is increasingly the answer."
+        }
+      },
+      {
+        "type": "heading",
+        "text": {
+          "fr": "Une position géographique unique",
+          "en": "A unique location"
+        }
+      },
+      {
+        "type": "paragraph",
+        "text": {
+          "fr": "À quelques heures de vol de l’Europe, du Moyen-Orient et des grandes capitales africaines, Casablanca relie trois continents. Son aéroport, son port et ses connexions ferroviaires à grande vitesse en font une plateforme logistique naturelle.",
+          "en": "A few hours’ flight from Europe, the Middle East and major African capitals, Casablanca connects three continents. Its airport, port and high-speed rail links make it a natural logistics platform."
+        }
+      },
+      {
+        "type": "heading",
+        "text": {
+          "fr": "Un écosystème d’affaires mature",
+          "en": "A mature business ecosystem"
+        }
+      },
+      {
+        "type": "paragraph",
+        "text": {
+          "fr": "Casablanca Finance City, sièges régionaux de groupes internationaux, banques et assureurs présents sur le continent : la ville concentre les décideurs, les partenaires et les talents dont une marque a besoin pour se développer en Afrique.",
+          "en": "Casablanca Finance City, regional headquarters of international groups, banks and insurers active across the continent: the city gathers the decision-makers, partners and talent a brand needs to grow in Africa."
+        }
+      },
+      {
+        "type": "heading",
+        "text": {
+          "fr": "Une capitale des événements",
+          "en": "An events capital"
+        }
+      },
+      {
+        "type": "paragraph",
+        "text": {
+          "fr": "Salons, congrès, forums et grands rendez-vous sportifs se multiplient, portés par des infrastructures en pleine modernisation à l’approche de 2030. Pour une marque, c’est autant d’occasions de rencontrer son marché.",
+          "en": "Trade shows, congresses, forums and major sporting events keep multiplying, driven by infrastructure being upgraded ahead of 2030. For a brand, each one is a chance to meet its market."
+        }
+      },
+      {
+        "type": "heading",
+        "text": {
+          "fr": "L’expertise locale fait la différence",
+          "en": "Local expertise makes the difference"
+        }
+      },
+      {
+        "type": "paragraph",
+        "text": {
+          "fr": "Langues (arabe, français, anglais), codes culturels, réglementation, réseau de prestataires et de médias : s’appuyer sur une agence locale permet d’aller vite tout en évitant les faux pas.",
+          "en": "Languages (Arabic, French, English), cultural codes, regulations, supplier and media networks: working with a local agency lets you move fast while avoiding missteps."
+        }
+      },
+      {
+        "type": "quote",
+        "text": {
+          "fr": "« Casablanca n’est pas seulement une porte d’entrée : c’est une base pour rayonner sur tout le continent. »",
+          "en": "“Casablanca isn’t just a gateway: it’s a base to reach the whole continent.”"
+        }
+      }
+    ],
+    "cta": {
+      "title": {
+        "fr": "Vous voulez vous lancer au Maroc ou en Afrique ?",
+        "en": "Looking to launch in Morocco or Africa?"
+      },
+      "text": {
         "fr": "",
         "en": ""
+      },
+      "button": {
+        "fr": "Parler à un expert",
+        "en": "Talk to an expert"
+      },
+      "href": "contact"
+    },
+    "seo": {
+      "description": {
+        "fr": "Pourquoi Casablanca est le hub idéal pour les marques internationales en Afrique : géographie, écosystème d’affaires, événements et expertise locale.",
+        "en": "Why Casablanca is the ideal hub for international brands in Africa: location, business ecosystem, events and local expertise."
       }
+    },
+    "keywords": {
+      "fr": "Casablanca hub Afrique, s’implanter au Maroc, Casablanca Finance City, marques internationales Afrique",
+      "en": "Casablanca Africa hub, setting up in Morocco, Casablanca Finance City, international brands Africa"
     }
   },
   {
@@ -787,17 +1804,134 @@
       "en": "The rules differ radically between an institutional event and a mass-market activation. Our guide to getting it right."
     },
     "date": "2026-05-28",
-    "readMinutes": 5,
+    "readMinutes": 6,
     "image": "/assets/work/studio/studio-28.jpg",
-    "imageAlt": "Événementiel B2B vs B2C",
-    "heroImage": "",
-    "blocks": [],
-    "cta": null,
-    "seo": {
-      "description": {
+    "imageAlt": "Event hall during set-up",
+    "heroImage": "/assets/work/studio/studio-28.jpg",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": {
+          "fr": "Un salon professionnel et un festival de marque n’ont pas grand-chose en commun — sauf qu’ils reposent tous deux sur l’expérience. Comprendre ce qui les distingue permet de choisir le bon format et les bons indicateurs.",
+          "en": "A trade show and a brand festival have little in common — except that both rely on experience. Understanding what sets them apart helps you choose the right format and the right metrics."
+        }
+      },
+      {
+        "type": "heading",
+        "text": {
+          "fr": "Des objectifs différents",
+          "en": "Different goals"
+        }
+      },
+      {
+        "type": "cards",
+        "items": [
+          {
+            "title": {
+              "fr": "B2B",
+              "en": "B2B"
+            },
+            "text": {
+              "fr": "Générer des leads qualifiés, raccourcir le cycle de vente, renforcer la relation avec quelques décideurs.",
+              "en": "Generate qualified leads, shorten the sales cycle, strengthen relationships with a few decision-makers."
+            }
+          },
+          {
+            "title": {
+              "fr": "B2C",
+              "en": "B2C"
+            },
+            "text": {
+              "fr": "Créer de la notoriété, de la préférence et du bouche-à-oreille auprès d’un large public.",
+              "en": "Build awareness, preference and word of mouth with a broad audience."
+            }
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": {
+          "fr": "Des formats adaptés",
+          "en": "Formats to match"
+        }
+      },
+      {
+        "type": "paragraph",
+        "text": {
+          "fr": "En B2B : salons, conventions, séminaires, tables rondes, démonstrations, dîners privés. En B2C : activations en points de vente, pop-up stores, festivals, roadshows, expériences immersives et événements digitaux.",
+          "en": "In B2B: trade shows, conventions, seminars, round tables, demos, private dinners. In B2C: in-store activations, pop-up stores, festivals, roadshows, immersive experiences and digital events."
+        }
+      },
+      {
+        "type": "heading",
+        "text": {
+          "fr": "Des messages et des tons distincts",
+          "en": "Distinct messages and tones"
+        }
+      },
+      {
+        "type": "paragraph",
+        "text": {
+          "fr": "Le B2B parle preuve, expertise et retour sur investissement ; le B2C parle émotion, plaisir et appartenance. Mais la frontière s’efface : les décideurs aussi veulent vivre des expériences mémorables.",
+          "en": "B2B speaks proof, expertise and return on investment; B2C speaks emotion, enjoyment and belonging. But the line is fading: decision-makers also want memorable experiences."
+        }
+      },
+      {
+        "type": "heading",
+        "text": {
+          "fr": "Des indicateurs de succès propres",
+          "en": "Their own success metrics"
+        }
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "text": {
+              "fr": "B2B : rendez-vous, leads qualifiés, opportunités créées, chiffre d’affaires influencé",
+              "en": "B2B: meetings, qualified leads, opportunities created, influenced revenue"
+            }
+          },
+          {
+            "text": {
+              "fr": "B2C : participation, contenus générés, portée sociale, ventes et inscriptions",
+              "en": "B2C: attendance, content generated, social reach, sales and sign-ups"
+            }
+          }
+        ]
+      },
+      {
+        "type": "quote",
+        "text": {
+          "fr": "« B2B ou B2C, on s’adresse toujours à des humains : la meilleure stratégie est celle qui crée une émotion utile à votre objectif. »",
+          "en": "“B2B or B2C, you’re always talking to humans: the best strategy is the one that creates an emotion that serves your goal.”"
+        }
+      }
+    ],
+    "cta": {
+      "title": {
+        "fr": "Quel format pour votre prochain événement ?",
+        "en": "Which format for your next event?"
+      },
+      "text": {
         "fr": "",
         "en": ""
+      },
+      "button": {
+        "fr": "Parler à un expert",
+        "en": "Talk to an expert"
+      },
+      "href": "contact"
+    },
+    "seo": {
+      "description": {
+        "fr": "Événement B2B ou B2C : objectifs, formats, messages et indicateurs de succès. Comment choisir la bonne stratégie événementielle.",
+        "en": "B2B vs B2C events: goals, formats, messages and success metrics. How to choose the right event strategy."
       }
+    },
+    "keywords": {
+      "fr": "événement B2B, événement B2C, stratégie événementielle, marketing expérientiel, activation grand public",
+      "en": "B2B event, B2C event, event strategy, experiential marketing, consumer activation"
     }
   }
 ]

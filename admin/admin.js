@@ -41,7 +41,7 @@
 
   // ------------------------------------------------------------------ schemas
   const CATS = [['marketing', '01 · Communication, Digital & Creative'], ['events', '02 · Events, Experiences, Scenography, Logistics & Catering'], ['innovation', '03 · Business Development, Innovation & Consulting'], ['retail', '04 · Marketing & Retail']];
-  const ICATS = [['morocco', 'Morocco'], ['strategy', 'Strategy'], ['events', 'Events'], ['africa', 'Africa'], ['trends', 'Trends']];
+  const ICATS = [['genz', 'Gen Z'], ['morocco', 'Morocco'], ['strategy', 'Strategy'], ['events', 'Events'], ['africa', 'Africa'], ['trends', 'Trends']];
   const HTML_HELP = 'You can use <strong>bold</strong>, <em>italic</em> and <br> for a line break.';
 
   const WORK = [
@@ -124,7 +124,7 @@
     ] },
   ];
 
-  const BLOCK_TYPES = [['paragraph', 'Paragraph'], ['heading', 'Heading'], ['quote', 'Highlighted quote'], ['cards', 'Cards (2×2 grid)'], ['image', 'Image'], ['html', 'Custom HTML']];
+  const BLOCK_TYPES = [['paragraph', 'Paragraph'], ['heading', 'Heading'], ['quote', 'Highlighted quote'], ['cards', 'Cards (2×2 grid)'], ['image', 'Image'], ['list', 'Bullet list'], ['faq', 'FAQ (questions & answers)'], ['html', 'Custom HTML']];
   const INSIGHTS = [
     { group: 'Basics', fields: [
       { key: 'title', type: 'i18n', label: 'Title', required: true },
@@ -148,6 +148,7 @@
       { key: 'cta.title', type: 'i18n', label: 'Title' },
       { key: 'cta.text', type: 'i18n', multiline: true, label: 'Text' },
       { key: 'cta.button', type: 'i18n', label: 'Button text' },
+      { key: 'cta.href', type: 'text', label: 'Button link (default: contact)', help: 'e.g. contact, gen-z-lab, contact?service=genz' },
     ] },
     { group: 'Google (SEO)', fields: [
       { key: 'seo.description', type: 'i18n', multiline: true, label: 'Google description', help: 'About 150 characters. Leave empty to use the summary.', counter: 160 },
@@ -362,12 +363,14 @@
     const fieldsFor = (b) => {
       if (b.type === 'cards') return [{ key: 'items', type: 'list', label: 'Cards', itemLabel: 'Card', of: { type: 'object', fields: [{ key: 'title', type: 'i18n', label: 'Title' }, { key: 'text', type: 'i18n', multiline: true, label: 'Text' }] } }];
       if (b.type === 'image') return [{ key: 'image', type: 'image', label: 'Image' }, { key: 'caption', type: 'i18n', label: 'Caption (optional)' }];
+      if (b.type === 'list') return [{ key: 'items', type: 'list', label: 'Bullets', itemLabel: 'Bullet', of: { type: 'object', fields: [{ key: 'text', type: 'i18n', label: 'Text' }] } }];
+      if (b.type === 'faq') return [{ key: 'items', type: 'list', label: 'Questions (also shown to Google as FAQ)', itemLabel: 'Question', of: { type: 'object', fields: [{ key: 'q', type: 'i18n', label: 'Question' }, { key: 'a', type: 'i18n', multiline: true, label: 'Answer' }] } }];
       if (b.type === 'html') return [{ key: 'html', type: 'i18n', multiline: true, label: 'HTML', help: 'For advanced layouts only.' }];
       return [{ key: 'text', type: 'i18n', multiline: b.type !== 'heading', label: b.type === 'heading' ? 'Heading' : 'Text', help: b.type === 'heading' ? null : HTML_HELP }];
     };
     const redraw = () => {
       const items = arr.map((b, i) => {
-        const sel = h('select', { class: 'btn-sm', style: 'width:auto', onchange: (e) => { b.type = e.target.value; if (b.type === 'cards' && !b.items) b.items = []; markDirty(); redraw(); } },
+        const sel = h('select', { class: 'btn-sm', style: 'width:auto', onchange: (e) => { b.type = e.target.value; if (['cards', 'list', 'faq'].includes(b.type) && !b.items) b.items = []; markDirty(); redraw(); } },
           BLOCK_TYPES.map(([v, t]) => h('option', { value: v, text: t })));
         sel.value = b.type || 'paragraph';
         const preview = plain((b.text && (b.text.en || b.text.fr)) || '');
@@ -376,9 +379,9 @@
           h('div', { class: 'body' }, renderFields(fieldsFor(b), b)));
       });
       const add = (type) => h('button', { type: 'button', class: 'btn btn-sm', onclick: () => {
-        arr.push(type === 'cards' ? { type, items: [] } : type === 'image' ? { type, image: '', caption: i18nEmpty() } : { type, text: i18nEmpty() }); markDirty(); redraw();
+        arr.push(['cards', 'list', 'faq'].includes(type) ? { type, items: [] } : type === 'image' ? { type, image: '', caption: i18nEmpty() } : { type, text: i18nEmpty() }); markDirty(); redraw();
       } }, icon('fa-solid fa-plus'), BLOCK_TYPES.find((x) => x[0] === type)[1]);
-      box.replaceChildren(h('div', { class: 'items' }, items), h('div', { class: 'chips', style: 'margin-top:10px' }, add('paragraph'), add('heading'), add('quote'), add('image'), add('cards')));
+      box.replaceChildren(h('div', { class: 'items' }, items), h('div', { class: 'chips', style: 'margin-top:10px' }, add('paragraph'), add('heading'), add('quote'), add('image'), add('cards'), add('list'), add('faq')));
     };
     redraw();
     return box;

@@ -900,3 +900,12 @@
   });
 
 })();
+
+/* Preselect the contact form service from ?service= (e.g. Gen Z Lab links) */
+(function () {
+  try {
+    var s = new URLSearchParams(location.search).get('service');
+    var sel = document.getElementById('service');
+    if (s && sel && sel.querySelector('option[value="' + s.replace(/[^a-z0-9-]/gi, '') + '"]')) sel.value = s;
+  } catch (e) {}
+})();
