@@ -128,6 +128,16 @@
       "source": "/fr/case-soiree-de-gala",
       "destination": "/fr/portfolio",
       "permanent": true
+    },
+    {
+      "source": "/blog-activation-campus-maroc",
+      "destination": "/blog-activation-jeunes-maroc",
+      "permanent": true
+    },
+    {
+      "source": "/fr/blog-activation-campus-maroc",
+      "destination": "/fr/blog-activation-jeunes-maroc",
+      "permanent": true
     }
   ],
   "rewrites": [

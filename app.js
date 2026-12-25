@@ -909,3 +909,47 @@
     if (s && sel && sel.querySelector('option[value="' + s.replace(/[^a-z0-9-]/gi, '') + '"]')) sel.value = s;
   } catch (e) {}
 })();
+
+/* Gen Z Lab: formats carousel + "Gen Z ready" quiz */
+(function () {
+  var track = document.querySelector('.gz-formats-track');
+  if (track) {
+    var step = function (d) { var c = track.querySelector('.gz-fmt'); track.scrollBy({ left: d * ((c ? c.offsetWidth : 320) + 16), behavior: 'smooth' }); };
+    var p = document.querySelector('.gz-fmt-prev'), n = document.querySelector('.gz-fmt-next');
+    if (p) p.addEventListener('click', function () { step(-1); });
+    if (n) n.addEventListener('click', function () { step(1); });
+  }
+  var quiz = document.querySelector('[data-gz-quiz]');
+  if (!quiz) return;
+  var fr = (document.documentElement.lang || '').indexOf('fr') === 0;
+  var items = [].slice.call(quiz.querySelectorAll('.gz-q-list li'));
+  var list = quiz.querySelector('.gz-q-list'), res = quiz.querySelector('.gz-q-result');
+  var MSG = [
+    [2, fr ? 'Votre marque a encore peu de prise sur la Gen Z. Bonne nouvelle : tout reste à construire, et vite. Notre Insight Sprint est le meilleur point de départ.' : 'Your brand has little grip on Gen Z yet. Good news: everything can be built, and fast. Our Insight Sprint is the best place to start.'],
+    [4, fr ? 'De bonnes bases ! Quelques leviers (créateurs, moments filmables, co-création) peuvent faire passer votre marque à la vitesse supérieure.' : 'Solid foundations! A few levers (creators, filmable moments, co-creation) can take your brand to the next level.'],
+    [5, fr ? 'Votre marque parle déjà Gen Z. Passons à l\'étape suivante : un drop, un pop-up ou un Youth Tour pour créer l\'événement.' : 'Your brand already speaks Gen Z. Let\'s take the next step: a drop, a pop-up or a Youth Tour to make some noise.']
+  ];
+  var answers = {};
+  items.forEach(function (li, i) {
+    li.querySelectorAll('button').forEach(function (b) {
+      b.addEventListener('click', function () {
+        answers[i] = +b.getAttribute('data-v');
+        li.querySelectorAll('button').forEach(function (x) { x.classList.toggle('is-on', x === b); });
+        li.classList.add('is-answered');
+        if (Object.keys(answers).length === items.length) {
+          var score = 0; for (var k in answers) score += answers[k];
+          var msg = MSG.filter(function (m) { return score <= m[0]; })[0][1];
+          setTimeout(function () {
+            quiz.querySelector('[data-gz-score]').textContent = score;
+            quiz.querySelector('[data-gz-msg]').textContent = msg;
+            list.hidden = true; res.hidden = false;
+          }, 350);
+        }
+      });
+    });
+  });
+  quiz.querySelector('.gz-q-reset').addEventListener('click', function () {
+    answers = {}; items.forEach(function (li) { li.classList.remove('is-answered'); li.querySelectorAll('button').forEach(function (x) { x.classList.remove('is-on'); }); });
+    res.hidden = true; list.hidden = false;
+  });
+})();

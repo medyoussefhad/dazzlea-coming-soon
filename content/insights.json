@@ -17,9 +17,9 @@
       "fr": "Authentique, filmable, participative : la Gen Z marocaine attend autre chose des marques. Les 7 règles que nous appliquons dans notre Gen Z Lab.",
       "en": "Authentic, filmable, participative: Moroccan Gen Z expects something different from brands. The 7 rules we apply in our Gen Z Lab."
     },
-    "image": "/assets/work/encg/encg-08.jpg",
-    "heroImage": "/assets/work/encg/encg-08.jpg",
-    "imageAlt": "Students celebrating at a graduation ceremony in Casablanca",
+    "image": "/assets/work/xlence/night/photos_04_the_room.jpg",
+    "heroImage": "/assets/work/xlence/night/photos_04_the_room.jpg",
+    "imageAlt": "Young audience in front of a lit stage, Casablanca",
     "keywords": {
       "fr": "marketing Gen Z Maroc, génération Z, marketing expérientiel, activation de marque, TikTok, influence",
       "en": "Gen Z marketing Morocco, Generation Z, experiential marketing, brand activation, TikTok, influencer marketing"
@@ -173,8 +173,8 @@
               "en": "What does the Dazzlea Gen Z Lab offer?"
             },
             "a": {
-              "fr": "Nous adaptons nos 4 pôles à la Gen Z : contenus vertical-first et campagnes créateurs, événements filmables et campus tours, panels et co-création, pop-ups, merch et retail phygital.",
-              "en": "We adapt our 4 poles to Gen Z: vertical-first content and creator campaigns, filmable events and campus tours, panels and co-creation, pop-ups, merch and phygital retail."
+              "fr": "Nous adaptons nos 4 pôles à la Gen Z : contenus vertical-first et campagnes créateurs, événements filmables et tournées jeunesse, panels et co-création, pop-ups, merch et retail phygital.",
+              "en": "We adapt our 4 poles to Gen Z: vertical-first content and creator campaigns, filmable events and youth tours, panels and co-creation, pop-ups, merch and phygital retail."
             }
           }
         ]
@@ -222,10 +222,10 @@
     },
     "image": "/assets/work/encg/encg-47.jpg",
     "heroImage": "/assets/work/encg/encg-47.jpg",
-    "imageAlt": "Live percussion show on a campus stage",
+    "imageAlt": "Live percussion show on stage",
     "keywords": {
-      "fr": "événement Gen Z, scénographie instagrammable, photo booth, contenu UGC, événement étudiant Maroc",
-      "en": "Gen Z event, instagrammable scenography, photo moment, UGC content, student event Morocco"
+      "fr": "événement Gen Z, scénographie instagrammable, photo booth, contenu UGC, événement jeunes Maroc",
+      "en": "Gen Z event, instagrammable scenography, photo moment, UGC content, youth event Morocco"
     },
     "blocks": [
       {
@@ -358,7 +358,7 @@
     }
   },
   {
-    "slug": "activation-campus-maroc",
+    "slug": "activation-jeunes-maroc",
     "featured": false,
     "category": "genz",
     "tag": {
@@ -368,40 +368,33 @@
     "date": "2026-12-15",
     "readMinutes": 6,
     "title": {
-      "fr": "Activations campus au Maroc : comment toucher les étudiants sans les déranger",
-      "en": "Campus activations in Morocco: how to reach students without interrupting them"
+      "fr": "Activations jeunesse au Maroc : toucher les 18-28 ans là où ils vivent",
+      "en": "Youth activations in Morocco: reaching 18–28 year-olds where they live"
     },
     "excerpt": {
-      "fr": "Job days, tournées campus, ambassadeurs, sampling : les formats qui fonctionnent auprès des étudiants marocains, et les erreurs à éviter.",
-      "en": "Job days, campus tours, ambassadors, sampling: the formats that work with Moroccan students, and the mistakes to avoid."
+      "fr": "Festivals, sport, été, gaming, créateurs : les terrains et formats qui fonctionnent auprès des jeunes Marocains, et les erreurs à éviter.",
+      "en": "Festivals, sport, summer, gaming, creators: the places and formats that work with young Moroccans, and the mistakes to avoid."
     },
-    "image": "/assets/work/encg/encg-21.jpg",
-    "heroImage": "/assets/work/encg/encg-21.jpg",
-    "imageAlt": "Students arriving at a campus event",
+    "image": "/assets/work/studio/studio-35.jpg",
+    "heroImage": "/assets/work/studio/studio-35.jpg",
+    "imageAlt": "Concert stage with red lights",
     "keywords": {
-      "fr": "activation campus Maroc, marketing étudiant, job day, ambassadeurs étudiants, marque employeur",
-      "en": "campus activation Morocco, student marketing, job day, student ambassadors, employer branding"
+      "fr": "activation jeunesse Maroc, marketing jeunes, Gen Z, festival, street marketing, ambassadeurs de marque",
+      "en": "youth activation Morocco, youth marketing, Gen Z, festival marketing, street marketing, brand ambassadors"
     },
     "blocks": [
       {
         "type": "paragraph",
         "text": {
-          "fr": "Universités, écoles de commerce et d’ingénieurs concentrent une audience Gen Z qualifiée, curieuse et très connectée. Pour une marque qui veut se faire connaître, recruter ou lancer un produit, le campus est un terrain idéal — à condition d’apporter de la valeur plutôt que de la publicité.",
-          "en": "Universities, business and engineering schools gather a qualified, curious and highly connected Gen Z audience. For a brand that wants awareness, recruitment or a product launch, campus is an ideal playground — as long as you bring value rather than advertising."
-        }
-      },
-      {
-        "type": "paragraph",
-        "text": {
-          "fr": "Nous organisons depuis plusieurs années des événements pour des écoles, de la remise des diplômes aux Job Days. Voici ce que nous avons appris.",
-          "en": "For several years we have produced events for schools, from graduation ceremonies to Job Days. Here is what we have learned."
+          "fr": "Les jeunes ne sont pas une cible que l’on attend devant la télévision : ils se déplacent entre festivals, terrains de sport, cafés, plages, salles de gaming et réseaux sociaux. Pour une marque, la question n’est pas seulement « quoi dire ? » mais « où et comment être présente ? ».",
+          "en": "Young people are not an audience waiting in front of the TV: they move between festivals, sports grounds, cafés, beaches, gaming venues and social media. For a brand, the question is not only “what do we say?” but “where and how do we show up?”."
         }
       },
       {
         "type": "heading",
         "text": {
-          "fr": "Les formats qui fonctionnent",
-          "en": "Formats that work"
+          "fr": "Les terrains qui comptent",
+          "en": "The places that matter"
         }
       },
       {
@@ -409,42 +402,42 @@
         "items": [
           {
             "title": {
-              "fr": "Job days & forums",
-              "en": "Job days & forums"
+              "fr": "Musique & festivals",
+              "en": "Music & festivals"
             },
             "text": {
-              "fr": "Rencontres recruteurs, ateliers CV, mini-conférences : idéal pour la marque employeur.",
-              "en": "Recruiter meetings, CV workshops, short talks: ideal for employer branding."
+              "fr": "Concerts, festivals et soirées : des moments d’émotion où une marque peut offrir une vraie expérience.",
+              "en": "Concerts, festivals and nights out: emotional moments where a brand can offer a real experience."
             }
           },
           {
             "title": {
-              "fr": "Tournées campus",
-              "en": "Campus tours"
+              "fr": "Sport & street culture",
+              "en": "Sport & street culture"
             },
             "text": {
-              "fr": "Un dispositif mobile (stand, jeu, sampling) qui passe d’école en école.",
-              "en": "A mobile set-up (booth, game, sampling) touring school after school."
+              "fr": "Football, basket, skate, running : des communautés passionnées et très visibles.",
+              "en": "Football, basketball, skating, running: passionate, highly visible communities."
             }
           },
           {
             "title": {
-              "fr": "Ambassadeurs",
-              "en": "Ambassadors"
+              "fr": "Gaming & e-sport",
+              "en": "Gaming & esports"
             },
             "text": {
-              "fr": "Des étudiants relais qui créent du contenu et animent leur communauté.",
-              "en": "Student ambassadors who create content and rally their community."
+              "fr": "Tournois, streams et salles de jeu : un univers où l’on participe au lieu de regarder.",
+              "en": "Tournaments, streams and gaming venues: a world where people play instead of watching."
             }
           },
           {
             "title": {
-              "fr": "Soirées & temps forts",
-              "en": "Nights & big moments"
+              "fr": "Été & lieux de vie",
+              "en": "Summer & everyday spots"
             },
             "text": {
-              "fr": "Galas, soirées, cérémonies : des moments à fort impact émotionnel.",
-              "en": "Galas, parties, ceremonies: moments with strong emotional impact."
+              "fr": "Plages, centres commerciaux, cafés : des dispositifs itinérants au plus près du quotidien.",
+              "en": "Beaches, malls, cafés: touring set-ups close to everyday life."
             }
           }
         ]
@@ -459,22 +452,22 @@
       {
         "type": "paragraph",
         "text": {
-          "fr": "Un étudiant donne de son temps à une marque s’il en retire quelque chose : une compétence, une opportunité de stage, une expérience mémorable, un produit utile. Les meilleures activations répondent à un vrai besoin de la vie étudiante.",
-          "en": "Students give a brand their time if they get something out of it: a skill, an internship opportunity, a memorable experience, a useful product. The best activations answer a real need of student life."
+          "fr": "Un jeune donne de son temps à une marque s’il en retire quelque chose : une expérience mémorable, un contenu à partager, un produit utile, une rencontre, une compétence. Les meilleures activations répondent à une vraie envie plutôt qu’à un besoin de visibilité de la marque.",
+          "en": "A young person gives a brand their time if they get something out of it: a memorable experience, content to share, a useful product, a connection, a skill. The best activations answer a real desire rather than the brand’s need to be seen."
         }
       },
       {
         "type": "heading",
         "text": {
-          "fr": "Travailler avec l’école et les associations",
-          "en": "Work with the school and student clubs"
+          "fr": "S’appuyer sur ceux qu’ils suivent",
+          "en": "Lean on the people they follow"
         }
       },
       {
         "type": "paragraph",
         "text": {
-          "fr": "Les bureaux des étudiants et les clubs connaissent les codes, le calendrier et les lieux. Les impliquer tôt garantit l’autorisation, la participation et une communication relayée de l’intérieur.",
-          "en": "Student unions and clubs know the codes, the calendar and the venues. Involving them early secures permission, attendance and communication relayed from the inside."
+          "fr": "Créateurs, clubs, collectifs et ambassadeurs connaissent les codes et parlent avec crédibilité. Les impliquer dès la conception garantit une activation qui sonne juste et un relais naturel en ligne.",
+          "en": "Creators, clubs, collectives and ambassadors know the codes and speak with credibility. Involving them from the start ensures an activation that feels right and spreads naturally online."
         }
       },
       {
@@ -489,8 +482,8 @@
         "items": [
           {
             "text": {
-              "fr": "Arriver en période d’examens",
-              "en": "Showing up during exam season"
+              "fr": "Copier un format vu ailleurs sans l’adapter aux codes locaux",
+              "en": "Copying a format seen elsewhere without adapting it to local codes"
             }
           },
           {
@@ -501,14 +494,14 @@
           },
           {
             "text": {
-              "fr": "Un discours trop institutionnel",
-              "en": "An overly corporate tone"
+              "fr": "Un ton trop institutionnel ou « jeune » forcé",
+              "en": "An overly corporate or forced “young” tone"
             }
           },
           {
             "text": {
-              "fr": "Ne rien prévoir pour la suite (contenus, contacts, offre)",
-              "en": "Planning nothing for afterwards (content, contacts, offer)"
+              "fr": "Ne rien prévoir pour la suite (contenus, communauté, offre)",
+              "en": "Planning nothing for afterwards (content, community, offer)"
             }
           }
         ]
@@ -518,22 +511,22 @@
         "items": [
           {
             "q": {
-              "fr": "Quel est le meilleur moment pour une activation campus ?",
-              "en": "When is the best time for a campus activation?"
+              "fr": "Quels sont les meilleurs moments pour une activation jeunesse au Maroc ?",
+              "en": "When is the best time for a youth activation in Morocco?"
             },
             "a": {
-              "fr": "La rentrée (septembre-octobre) et le début du second semestre sont les plus favorables. Il faut éviter les périodes d’examens et les vacances.",
-              "en": "Back-to-school (September–October) and the start of the second semester work best. Avoid exam periods and holidays."
+              "fr": "L’été, la saison des festivals, les grands rendez-vous sportifs et les périodes de fêtes sont les plus porteurs. Le bon moment dépend de votre produit et du terrain choisi.",
+              "en": "Summer, festival season, major sporting events and holiday periods work best. The right timing depends on your product and the place you choose."
             }
           },
           {
             "q": {
-              "fr": "Comment mesurer une activation campus ?",
-              "en": "How do you measure a campus activation?"
+              "fr": "Comment mesurer une activation jeunesse ?",
+              "en": "How do you measure a youth activation?"
             },
             "a": {
-              "fr": "Participation, contacts qualifiés collectés, candidatures reçues, contenus générés et engagement sur les réseaux sont les indicateurs les plus utiles.",
-              "en": "Attendance, qualified contacts collected, applications received, content generated and social engagement are the most useful indicators."
+              "fr": "Participation, contacts collectés, contenus générés, engagement et portée sur les réseaux, puis ventes ou inscriptions : ce sont les indicateurs les plus utiles.",
+              "en": "Attendance, contacts collected, content generated, social engagement and reach, then sales or sign-ups: these are the most useful indicators."
             }
           }
         ]
@@ -541,8 +534,8 @@
     ],
     "cta": {
       "title": {
-        "fr": "Un projet campus ou étudiant ?",
-        "en": "A campus or student project?"
+        "fr": "Un projet pour toucher les jeunes ?",
+        "en": "A project to reach young people?"
       },
       "text": {
         "fr": "",
@@ -556,8 +549,8 @@
     },
     "seo": {
       "description": {
-        "fr": "Activation campus au Maroc : job days, tournées, ambassadeurs, sampling. Les formats qui touchent les étudiants et les erreurs à éviter, par Dazzlea.",
-        "en": "Campus activations in Morocco: job days, tours, ambassadors, sampling. Formats that reach students and mistakes to avoid, by Dazzlea."
+        "fr": "Activation jeunesse au Maroc : festivals, sport, gaming, été et créateurs. Les terrains et formats qui touchent les 18-28 ans, et les erreurs à éviter.",
+        "en": "Youth activations in Morocco: festivals, sport, gaming, summer and creators. The places and formats that reach 18–28 year-olds, and mistakes to avoid."
       }
     }
   },
